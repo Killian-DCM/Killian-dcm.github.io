@@ -195,7 +195,7 @@ function deleteCookie(name) {
 // ----- Bandeau cookies -----
 (function () {
   if (getCookie("cookies_choix")) return;
-  const img = new URL("../assets/img/cookie.png", document.currentScript ? document.currentScript.src : location.href).href;
+  const img = new URL("../assets/img/cookie.png?v=2", document.currentScript ? document.currentScript.src : location.href).href;
   const box = document.createElement("div");
   box.className = "cookie-banner";
   box.setAttribute("role", "dialog");
