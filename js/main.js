@@ -142,12 +142,15 @@ if (fine && !calm) {
       const a = points[i - 1], b = points[i];
       const k = 1 - (now - b.t) / LIFE;          // 1 = récent, 0 = ancien
       const p = i / points.length;               // position dans la traînée
-      // dégradé du violet (queue) au bleu (tête)
-      const r = Math.round(167 + (61 - 167) * p);
-      const g = Math.round(139 + (123 - 139) * p);
-      const bl = Math.round(250 + (255 - 250) * p);
+      // dégradé de la queue vers la tête (violet → bleu, ou vert → rouge en mode Noël)
+      const xm = document.documentElement.classList.contains("xmas");
+      const from = xm ? [46, 204, 113] : [167, 139, 250];
+      const to = xm ? [255, 64, 87] : [61, 123, 255];
+      const r = Math.round(from[0] + (to[0] - from[0]) * p);
+      const g = Math.round(from[1] + (to[1] - from[1]) * p);
+      const bl = Math.round(from[2] + (to[2] - from[2]) * p);
       ctx.strokeStyle = `rgba(${r}, ${g}, ${bl}, ${0.75 * k})`;
-      ctx.shadowColor = `rgba(61, 123, 255, ${0.8 * k})`;
+      ctx.shadowColor = `rgba(${to[0]}, ${to[1]}, ${to[2]}, ${0.8 * k})`;
       ctx.lineWidth = 1 + 4 * k;
       ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
     }
@@ -255,4 +258,216 @@ function deleteCookie(name) {
     el.append(bar, body);
     el.classList.add("term");
   });
+})();
+
+/* =====================================================================
+   EASTER EGG — MODE NOËL
+   Activation : taper « noel » au clavier, le code Konami
+   (↑ ↑ ↓ ↓ ← → ← → B A), ou cliquer 5 fois rapidement sur le « @ » du logo.
+   Musique : « Jingle Bells » (J. Pierpont, 1857 — domaine public),
+   jouée par le synthétiseur du navigateur (aucun fichier audio).
+   ===================================================================== */
+(function () {
+  const root = document.documentElement;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let canvas, ctx, trees = [], raf = null, audio = null, toast = null, muted = false;
+
+  // ---------- Déclencheurs ----------
+  const KONAMI = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
+  let keys = [];
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest && e.target.closest("input, textarea")) return;
+    keys.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
+    keys = keys.slice(-10);
+    const typed = keys.filter((k) => k.length === 1).join("");
+    if (typed.endsWith("noel") || keys.join(",") === KONAMI.join(",")) { keys = []; toggle(); }
+    if (e.key === "Escape" && root.classList.contains("xmas")) stop();
+  });
+  const at = document.querySelector(".logo span");
+  let clicks = [];
+  if (at) at.addEventListener("click", (e) => {
+    const now = Date.now();
+    clicks = clicks.filter((t) => now - t < 2000).concat(now);
+    if (clicks.length >= 5) { e.preventDefault(); e.stopPropagation(); clicks = []; toggle(); }
+  });
+
+  function toggle() { root.classList.contains("xmas") ? stop() : start(); }
+
+  // ---------- Démarrage / arrêt ----------
+  function start() {
+    root.classList.add("xmas");
+    showToast();
+    if (!reduce) startTrees();
+    startMusic();
+  }
+  function stop() {
+    root.classList.remove("xmas");
+    stopTrees();
+    stopMusic();
+    if (toast) { toast.classList.remove("show"); const t = toast; toast = null; setTimeout(() => t.remove(), 400); }
+  }
+
+  // ---------- Bandeau ----------
+  function showToast() {
+    toast = document.createElement("div");
+    toast.className = "xmas-toast";
+    toast.setAttribute("role", "status");
+    toast.innerHTML = '<span>🎄 Joyeux Noël ! Mode festif activé</span>' +
+      '<button data-x="mute">🔇 Couper la musique</button><button data-x="off">Quitter</button>';
+    document.body.appendChild(toast);
+    requestAnimationFrame(() => toast.classList.add("show"));
+    toast.querySelector('[data-x="off"]').onclick = stop;
+    const m = toast.querySelector('[data-x="mute"]');
+    m.onclick = () => {
+      muted = !muted;
+      if (audio) audio.master.gain.setTargetAtTime(muted ? 0 : 0.18, audio.ctx.currentTime, 0.05);
+      m.textContent = muted ? "🔊 Remettre la musique" : "🔇 Couper la musique";
+    };
+  }
+
+  // ---------- Sapins qui tombent ----------
+  function startTrees() {
+    canvas = document.createElement("canvas");
+    canvas.className = "xmas-canvas";
+    document.body.appendChild(canvas);
+    ctx = canvas.getContext("2d");
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const resize = () => { canvas.width = innerWidth * dpr; canvas.height = innerHeight * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    resize(); canvas._resize = resize; addEventListener("resize", resize);
+    const count = innerWidth < 600 ? 18 : 36;
+    trees = Array.from({ length: count }, () => newTree(true));
+    let last = performance.now();
+    const loop = (now) => {
+      const dt = Math.min((now - last) / 1000, 0.05); last = now;
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      trees.forEach((t, i) => {
+        t.y += t.vy * dt; t.phase += t.sway * dt; t.rot += t.vr * dt;
+        const x = t.x + Math.sin(t.phase) * 22;
+        if (t.y - t.s > innerHeight) trees[i] = newTree(false);
+        t.kind ? drawFlake(x, t.y, t.s * .35, t.a) : drawTree(x, t.y, t.s, t.rot, t.a);
+      });
+      raf = requestAnimationFrame(loop);
+    };
+    raf = requestAnimationFrame(loop);
+  }
+  function newTree(anywhere) {
+    const s = 12 + Math.random() * 18;
+    return {
+      x: Math.random() * innerWidth, y: anywhere ? Math.random() * innerHeight - innerHeight : -40,
+      s, vy: 30 + Math.random() * 50 + s, sway: .6 + Math.random() * 1.2, phase: Math.random() * 6.28,
+      rot: (Math.random() - .5) * .6, vr: (Math.random() - .5) * .8, a: .55 + Math.random() * .4,
+      kind: Math.random() < .3 ? 1 : 0, // 30 % de flocons de neige
+    };
+  }
+  function drawTree(x, y, s, rot, a) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha = a;
+    ctx.shadowColor = "rgba(61, 220, 132, .9)"; ctx.shadowBlur = 8;
+    ctx.fillStyle = "#2ecc71";
+    for (let i = 0; i < 3; i++) {             // trois étages de branches
+      const w = s * (0.55 + i * 0.22), top = -s * 0.9 + i * s * 0.42;
+      ctx.beginPath(); ctx.moveTo(0, top); ctx.lineTo(w, top + s * 0.62); ctx.lineTo(-w, top + s * 0.62); ctx.closePath(); ctx.fill();
+    }
+    ctx.shadowBlur = 0; ctx.fillStyle = "#8b5a2b";
+    ctx.fillRect(-s * .1, s * .5, s * .2, s * .22);  // tronc
+    ctx.shadowColor = "rgba(255, 209, 102, 1)"; ctx.shadowBlur = 10; ctx.fillStyle = "#ffd166";
+    star(0, -s * .95, s * .18);                       // étoile
+    ctx.shadowBlur = 0;
+    [["#ff4057", -.25, .05], ["#5ab0ff", .3, .25], ["#ffd166", -.1, .45]].forEach(([c, bx, by]) => {
+      ctx.fillStyle = c; ctx.beginPath(); ctx.arc(s * bx, s * by, s * .07, 0, 6.28); ctx.fill(); // boules
+    });
+    ctx.restore();
+  }
+  function star(cx, cy, r) {
+    ctx.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const ang = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .45 : r;
+      ctx.lineTo(cx + Math.cos(ang) * rr, cy + Math.sin(ang) * rr);
+    }
+    ctx.closePath(); ctx.fill();
+  }
+  function drawFlake(x, y, r, a) {
+    ctx.save(); ctx.globalAlpha = a * .8; ctx.fillStyle = "#ffffff";
+    ctx.shadowColor = "rgba(255,255,255,.9)"; ctx.shadowBlur = 6;
+    ctx.beginPath(); ctx.arc(x, y, Math.max(1.5, r * .35), 0, 6.28); ctx.fill(); ctx.restore();
+  }
+  function stopTrees() {
+    if (raf) cancelAnimationFrame(raf); raf = null;
+    if (canvas) { removeEventListener("resize", canvas._resize); canvas.remove(); canvas = null; }
+    trees = [];
+  }
+
+  // ---------- Musique : Jingle Bells (domaine public) ----------
+  const N = { C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23, G4: 392.0, A4: 440.0, B4: 493.88,
+              C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99,
+              C3: 130.81, F3: 174.61, G3: 196.0, D3: 146.83 };
+  // [note, durée en temps]
+  const MELODY = [
+    ["E5",1],["E5",1],["E5",2], ["E5",1],["E5",1],["E5",2], ["E5",1],["G5",1],["C5",1.5],["D5",.5], ["E5",4],
+    ["F5",1],["F5",1],["F5",1.5],["F5",.5], ["F5",1],["E5",1],["E5",1],["E5",.5],["E5",.5],
+    ["E5",1],["D5",1],["D5",1],["E5",1], ["D5",2],["G5",2],
+    ["E5",1],["E5",1],["E5",2], ["E5",1],["E5",1],["E5",2], ["E5",1],["G5",1],["C5",1.5],["D5",.5], ["E5",4],
+    ["F5",1],["F5",1],["F5",1.5],["F5",.5], ["F5",1],["E5",1],["E5",1],["E5",.5],["E5",.5],
+    ["G5",1],["G5",1],["F5",1],["D5",1], ["C5",4],
+  ];
+  // une note de basse par mesure (4 temps)
+  const BASS = ["C3","C3","C3","C3","F3","C3","G3","G3","C3","C3","C3","C3","F3","C3","G3","C3"];
+  const BEAT = 60 / 168;
+
+  function startMusic() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ac = new AC();
+    const master = ac.createGain();
+    master.gain.value = muted ? 0 : 0.18;
+    master.connect(ac.destination);
+    audio = { ctx: ac, master, timer: null, next: ac.currentTime + 0.1 };
+    const schedule = () => {
+      // programme une boucle complète du refrain à l'avance
+      while (audio && audio.next < ac.currentTime + 1) {
+        let t = audio.next;
+        MELODY.forEach(([n, d]) => { bell(ac, master, N[n], t, d * BEAT); t += d * BEAT; });
+        BASS.forEach((n, i) => { pluck(ac, master, N[n], audio.next + i * 4 * BEAT, 3.5 * BEAT); });
+        for (let i = 0; i < 64; i += 1) jingle(ac, master, audio.next + i * BEAT);   // grelots sur chaque temps
+        audio.next = t + 2 * BEAT; // courte pause avant de reprendre
+      }
+    };
+    schedule();
+    audio.timer = setInterval(schedule, 500);
+  }
+  function bell(ac, out, f, t, d) {
+    // son de clochette : fondamentale + harmonique, attaque rapide, décroissance douce
+    [[1, .5], [2.01, .18], [3.02, .07]].forEach(([mult, vol]) => {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = "sine"; o.frequency.value = f * mult;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(vol, t + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0008, t + Math.max(d, .25) * 1.4);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t + Math.max(d, .25) * 1.5);
+    });
+  }
+  function pluck(ac, out, f, t, d) {
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = "triangle"; o.frequency.value = f;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.35, t + .02);
+    g.gain.exponentialRampToValueAtTime(.001, t + d);
+    o.connect(g); g.connect(out); o.start(t); o.stop(t + d + .05);
+  }
+  let noise = null;
+  function jingle(ac, out, t) {
+    if (!noise) {
+      noise = ac.createBuffer(1, ac.sampleRate * .15, ac.sampleRate);
+      const data = noise.getChannelData(0);
+      for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / data.length, 3);
+    }
+    const s = ac.createBufferSource(), hp = ac.createBiquadFilter(), g = ac.createGain();
+    s.buffer = noise; hp.type = "highpass"; hp.frequency.value = 7000; g.gain.value = .12;
+    s.connect(hp); hp.connect(g); g.connect(out); s.start(t);
+  }
+  function stopMusic() {
+    if (!audio) return;
+    clearInterval(audio.timer);
+    const a = audio; audio = null; noise = null;
+    a.master.gain.setTargetAtTime(0, a.ctx.currentTime, 0.08);
+    setTimeout(() => a.ctx.close(), 400);
+  }
 })();
