@@ -257,3 +257,11 @@ header { z-index: 20; }
 /* ----- Traînée du curseur ----- */
 .cursor-trail { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 98; }
 @media (hover: none), (prefers-reduced-motion: reduce) { .cursor-trail { display: none; } }
+
+/* ----- Navigation par onglets ----- */
+html.tabs { scroll-behavior: auto; }
+html.tabs main > section { display: none; min-height: calc(100vh - 64px - 80px); }
+html.tabs main > section.current { display: block; animation: tabIn .45s ease; }
+html.tabs main > section.hero.current { display: flex; }
+@keyframes tabIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html.tabs main > section.current { animation: none; } }

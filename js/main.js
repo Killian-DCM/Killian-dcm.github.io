@@ -29,18 +29,30 @@ if ("IntersectionObserver" in window) {
   reveals.forEach((el) => el.classList.add("visible"));
 }
 
-// Lien actif dans le menu selon la section visible (page d'accueil)
-const sections = document.querySelectorAll("main section[id]");
+// Navigation par onglets : une seule section affichée à la fois
+const sections = document.querySelectorAll("main > section[id]");
 const navLinks = document.querySelectorAll('.nav ul a[href^="#"]');
-if (sections.length && navLinks.length) {
-  const spy = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === "#" + e.target.id));
-      }
+function showSection(id) {
+  const target = document.getElementById(id) ? id : "accueil";
+  sections.forEach((s) => s.classList.toggle("current", s.id === target));
+  navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === "#" + target));
+  window.scrollTo(0, 0);
+}
+if (sections.length) {
+  document.documentElement.classList.add("tabs");
+  // tous les liens internes (#section) changent d'onglet au lieu de faire défiler
+  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+    a.addEventListener("click", (e) => {
+      const id = a.getAttribute("href").slice(1);
+      if (!document.getElementById(id)) return;
+      e.preventDefault();
+      history.pushState(null, "", "#" + id);
+      showSection(id);
     });
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  sections.forEach((s) => spy.observe(s));
+  });
+  // boutons Précédent / Suivant du navigateur, et liens depuis les fiches (index.html#projets)
+  addEventListener("popstate", () => showSection(location.hash.slice(1)));
+  showSection(location.hash.slice(1));
 }
 
 // Modale mentions légales
