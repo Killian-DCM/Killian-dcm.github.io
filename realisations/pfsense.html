@@ -6,7 +6,15 @@
   <title>Pare-feu pfSense sous VMware | Killian — BTS SIO SISR</title>
   <meta name="description" content="Portfolio de Killian, étudiant en BTS SIO option SISR en alternance : réseaux, systèmes, sécurité.">
   <meta name="theme-color" content="#0b0f19">
-  <link rel="stylesheet" href="../css/style.css?v=4">
+  <script>
+    /* applique le thème avant l'affichage pour éviter un flash */
+    (function () {
+      var m = document.cookie.match(/(?:^|; )theme=(light|dark)/);
+      var t = m ? m[1] : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/style.css?v=5">
 </head>
 <body>
   <header>
@@ -143,10 +151,11 @@
       <h3 id="mentions-titre">Mentions légales</h3>
       <p><strong>Éditeur :</strong> Killian Da Costa Macedo, étudiant en BTS SIO — kdacostamacedo@gmail.com</p>
       <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise aucun cookie de suivi.</p>
+      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée personnelle et n'utilise aucun cookie de suivi ni de publicité.</p>
+      <p><strong>Cookies :</strong> deux cookies fonctionnels peuvent être déposés, uniquement dans ton navigateur : <code>theme</code> (mode clair ou sombre choisi, conservé 1 an) et <code>cookies_choix</code> (ta réponse au bandeau cookies, conservée 6 mois). Ils ne sont transmis à personne. Si tu refuses, le cookie <code>theme</code> n'est pas enregistré : le mode choisi ne vaut que pour la visite en cours.</p>
       <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
     </div>
   </div>
-  <script src="../js/main.js?v=4"></script>
+  <script src="../js/main.js?v=5"></script>
 </body>
 </html>

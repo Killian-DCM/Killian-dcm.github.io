@@ -155,12 +155,43 @@ if (fine && !calm) {
   })();
 }
 
-// Bandeau cookies (le site n'utilise aucun cookie de suivi ; seul le choix est mémorisé)
+// ----- Cookies (fonctionnels uniquement) -----
+function getCookie(name) {
+  const m = document.cookie.match(new RegExp("(?:^|; )" + name + "=([^;]*)"));
+  return m ? decodeURIComponent(m[1]) : null;
+}
+function setCookie(name, value, days) {
+  const secure = location.protocol === "https:" ? "; Secure" : "";
+  document.cookie = `${name}=${encodeURIComponent(value)}; max-age=${days * 86400}; path=/; SameSite=Lax${secure}`;
+}
+function deleteCookie(name) {
+  document.cookie = `${name}=; max-age=0; path=/; SameSite=Lax`;
+}
+
+// ----- Mode clair / sombre -----
 (function () {
-  const KEY = "cookie-choice";
-  let saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) {}
-  if (saved) return;
+  const root = document.documentElement;
+  const nav = document.querySelector(".nav");
+  if (!nav) return;
+  const btn = document.createElement("button");
+  btn.className = "theme-toggle";
+  btn.setAttribute("aria-label", "Basculer entre mode clair et mode sombre");
+  btn.title = "Mode clair / sombre";
+  btn.innerHTML =
+    '<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>' +
+    '<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  nav.appendChild(btn);
+  btn.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    root.setAttribute("data-theme", next);
+    // le choix n'est enregistré que si le visiteur n'a pas refusé les cookies
+    if (getCookie("cookies_choix") !== "refus") setCookie("theme", next, 365);
+  });
+})();
+
+// ----- Bandeau cookies -----
+(function () {
+  if (getCookie("cookies_choix")) return;
   const img = new URL("../assets/img/cookie.png", document.currentScript ? document.currentScript.src : location.href).href;
   const box = document.createElement("div");
   box.className = "cookie-banner";
@@ -170,15 +201,18 @@ if (fine && !calm) {
     <img src="${img}" alt="">
     <div>
       <h4>Un cookie ?</h4>
-      <p>Ce portfolio n'utilise aucun cookie de suivi ni de publicité. Seul ton choix ci-dessous est mémorisé dans ton navigateur.</p>
-      <button class="btn" data-choice="ok">J'ai compris</button>
+      <p>Aucun cookie de suivi ni de publicité ici. Ce site utilise seulement un cookie <strong>theme</strong> pour retenir ton choix de mode clair ou sombre (1 an), et un cookie pour retenir ta réponse à ce message (6 mois). Si tu refuses, ton mode ne sera pas mémorisé.</p>
+      <button class="btn" data-choice="ok">Accepter</button>
       <button class="btn ghost" data-choice="refus">Refuser</button>
     </div>`;
   document.body.appendChild(box);
   setTimeout(() => box.classList.add("show"), 900);
   box.querySelectorAll("[data-choice]").forEach((b) =>
     b.addEventListener("click", () => {
-      try { localStorage.setItem(KEY, b.dataset.choice); } catch (e) {}
+      const choice = b.dataset.choice;
+      setCookie("cookies_choix", choice, 182);
+      if (choice === "refus") deleteCookie("theme");
+      else setCookie("theme", document.documentElement.getAttribute("data-theme"), 365);
       box.classList.remove("show");
       setTimeout(() => box.remove(), 600);
     })
