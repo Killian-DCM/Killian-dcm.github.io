@@ -356,3 +356,27 @@ html[data-theme="light"] .theme-toggle .moon { display: none; }
 h1, h2, h3, h4 { font-weight: 800; letter-spacing: -.01em; }
 .btn, .badge, .filters button { font-weight: 700; }
 .filters button { font-family: inherit; }
+
+/* ----- Effet tube néon (cœur blanc + halo coloré) ----- */
+.hero h1 .neon,
+.logo span {
+  color: #f2f6ff;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 4px rgba(255, 255, 255, .8),
+    0 0 8px #3d7bff,
+    0 0 16px #3d7bff,
+    0 0 32px rgba(61, 123, 255, .7),
+    0 0 60px rgba(61, 123, 255, .45);
+}
+/* mode clair : le blanc pur disparaîtrait sur fond clair, on garde un cœur lumineux bleuté */
+html[data-theme="light"] .hero h1 .neon,
+html[data-theme="light"] .logo span {
+  color: #eef3ff;
+  text-shadow:
+    0 0 1px #fff,
+    0 0 3px #2456e6,
+    0 0 6px #2456e6,
+    0 0 12px rgba(36, 86, 230, .85),
+    0 0 26px rgba(36, 86, 230, .5);
+}
