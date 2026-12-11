@@ -253,3 +253,7 @@ header { z-index: 20; }
 @media (hover: none), (prefers-reduced-motion: reduce) {
   .cursor-glow, .cursor-dot, .click-ring { display: none; }
 }
+
+/* ----- Traînée du curseur ----- */
+.cursor-trail { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 98; }
+@media (hover: none), (prefers-reduced-motion: reduce) { .cursor-trail { display: none; } }

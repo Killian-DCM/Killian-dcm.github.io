@@ -99,3 +99,46 @@ if (fine && !calm) {
     });
   });
 }
+
+// Traînée lumineuse derrière le curseur
+if (fine && !calm) {
+  const cv = document.createElement("canvas");
+  cv.className = "cursor-trail";
+  document.body.appendChild(cv);
+  const ctx = cv.getContext("2d");
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const resize = () => {
+    cv.width = innerWidth * dpr; cv.height = innerHeight * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  resize();
+  addEventListener("resize", resize);
+
+  const points = [];          // positions récentes du curseur
+  const LIFE = 450;           // durée de vie d'un point (ms)
+  document.addEventListener("mousemove", (e) => {
+    points.push({ x: e.clientX, y: e.clientY, t: performance.now() });
+  });
+
+  (function draw() {
+    const now = performance.now();
+    while (points.length && now - points[0].t > LIFE) points.shift();
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    ctx.lineCap = "round";
+    ctx.shadowBlur = 12;
+    for (let i = 1; i < points.length; i++) {
+      const a = points[i - 1], b = points[i];
+      const k = 1 - (now - b.t) / LIFE;          // 1 = récent, 0 = ancien
+      const p = i / points.length;               // position dans la traînée
+      // dégradé du violet (queue) au bleu (tête)
+      const r = Math.round(167 + (61 - 167) * p);
+      const g = Math.round(139 + (123 - 139) * p);
+      const bl = Math.round(250 + (255 - 250) * p);
+      ctx.strokeStyle = `rgba(${r}, ${g}, ${bl}, ${0.75 * k})`;
+      ctx.shadowColor = `rgba(61, 123, 255, ${0.8 * k})`;
+      ctx.lineWidth = 1 + 4 * k;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    requestAnimationFrame(draw);
+  })();
+}
