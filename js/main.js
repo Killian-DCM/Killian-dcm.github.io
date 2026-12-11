@@ -56,3 +56,46 @@ if (modal) {
 // Année automatique
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+
+// Effets souris : halo qui suit le curseur + onde au clic
+const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (fine && !calm) {
+  const glow = document.createElement("div");
+  const dot = document.createElement("div");
+  glow.className = "cursor-glow";
+  dot.className = "cursor-dot";
+  document.body.append(glow, dot);
+
+  let mx = 0, my = 0, gx = 0, gy = 0;
+  document.addEventListener("mousemove", (e) => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.transform = `translate(${mx}px, ${my}px)`;
+    glow.classList.add("on"); dot.classList.add("on");
+  });
+  document.addEventListener("mouseleave", () => { glow.classList.remove("on"); dot.classList.remove("on"); });
+
+  // le halo suit avec un léger retard pour un effet fluide
+  (function follow() {
+    gx += (mx - gx) * 0.12; gy += (my - gy) * 0.12;
+    glow.style.transform = `translate(${gx}px, ${gy}px)`;
+    requestAnimationFrame(follow);
+  })();
+
+  // le point grossit au survol des liens et boutons
+  document.addEventListener("mouseover", (e) => {
+    dot.classList.toggle("hover", !!e.target.closest("a, button"));
+  });
+
+  // onde néon au clic (cyan puis violet)
+  document.addEventListener("mousedown", (e) => {
+    ["", "v"].forEach((cls) => {
+      const r = document.createElement("span");
+      r.className = "click-ring " + cls;
+      r.style.left = e.clientX + "px";
+      r.style.top = e.clientY + "px";
+      document.body.appendChild(r);
+      setTimeout(() => r.remove(), 800);
+    });
+  });
+}
