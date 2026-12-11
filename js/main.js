@@ -154,3 +154,33 @@ if (fine && !calm) {
     requestAnimationFrame(draw);
   })();
 }
+
+// Bandeau cookies (le site n'utilise aucun cookie de suivi ; seul le choix est mémorisé)
+(function () {
+  const KEY = "cookie-choice";
+  let saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (saved) return;
+  const img = new URL("../assets/img/cookie.png", document.currentScript ? document.currentScript.src : location.href).href;
+  const box = document.createElement("div");
+  box.className = "cookie-banner";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-label", "Cookies");
+  box.innerHTML = `
+    <img src="${img}" alt="">
+    <div>
+      <h4>Un cookie ?</h4>
+      <p>Ce portfolio n'utilise aucun cookie de suivi ni de publicité. Seul ton choix ci-dessous est mémorisé dans ton navigateur.</p>
+      <button class="btn" data-choice="ok">J'ai compris</button>
+      <button class="btn ghost" data-choice="refus">Refuser</button>
+    </div>`;
+  document.body.appendChild(box);
+  setTimeout(() => box.classList.add("show"), 900);
+  box.querySelectorAll("[data-choice]").forEach((b) =>
+    b.addEventListener("click", () => {
+      try { localStorage.setItem(KEY, b.dataset.choice); } catch (e) {}
+      box.classList.remove("show");
+      setTimeout(() => box.remove(), 600);
+    })
+  );
+})();
