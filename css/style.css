@@ -740,3 +740,44 @@ h1, h2, h3, h4 { font-weight: 800; letter-spacing: -.01em; }
     2.91px -0.74px 0.6px rgb(15, 55, 150),
     2.94px 0.60px 0.6px rgb(15, 55, 150);
 }
+
+/* ===== Fenêtres façon Terminal macOS ===== */
+.term { padding: 0 !important; overflow: hidden; display: flex; flex-direction: column; }
+.term-bar {
+  position: relative; display: flex; align-items: center; height: 32px; padding: 0 .8rem; flex-shrink: 0;
+  background: var(--bg-2); border-bottom: 1px solid var(--border);
+}
+.term-dots { display: flex; gap: 7px; }
+.term-dots i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+.term-dots i:nth-child(1) { background: #ff5f57; }
+.term-dots i:nth-child(2) { background: #febc2e; }
+.term-dots i:nth-child(3) { background: #28c840; }
+.term-title {
+  position: absolute; left: 70px; right: 70px; text-align: center; font-family: var(--mono);
+  font-size: .72rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.term-body { padding: 1.3rem 1.5rem 1.5rem; flex: 1; }
+.term-body, .term-body p, .term-body h3, .term-body h2 { font-family: var(--mono); }
+.term-body p { font-size: .86rem; line-height: 1.65; }
+.term-body h3 { font-size: 1rem; font-weight: 700; letter-spacing: 0; }
+.term-body h3::before { content: "$ "; color: var(--neon); }
+.term-body > p:last-of-type::after {
+  content: ""; display: inline-block; width: .55em; height: 1.05em; margin-left: .3em; vertical-align: -.2em;
+  background: var(--neon); opacity: .8; animation: blink 1.1s steps(1) infinite;
+}
+.callout.term .term-body, .meta.term .term-body { font-size: .95rem; }
+.meta.term { border-left: 1px solid var(--border); border-radius: var(--radius); }
+.callout.term { border-left: 1px solid var(--border); border-radius: var(--radius); }
+.contact-box.term .term-body { padding: 2rem; }
+.contact-box.term .term-body h2::before { content: "$ "; color: var(--neon); }
+.term .icon { margin-bottom: .9rem; }
+@media (prefers-reduced-motion: reduce) { .term-body > p:last-of-type::after { animation: none; } }
+.term-doc {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  margin: 1.6rem 0;
+}
+.page .term-body h2 { font-size: 1.1rem; margin: 0 0 1rem; padding: 0; border: 0; }
+.page .term-body h2::before { content: "$ "; color: var(--neon); }
+.term-body li { font-family: var(--mono); font-size: .86rem; }
+.term-body table, .term-body figure { font-family: var(--mono); font-size: .82rem; }
+.term-body figure:last-child, .term-body table:last-child, .term-body ul:last-child { margin-bottom: 0; }

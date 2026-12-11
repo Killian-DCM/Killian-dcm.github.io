@@ -218,3 +218,41 @@ function deleteCookie(name) {
     })
   );
 })();
+
+// ----- Fenêtres façon Terminal macOS -----
+(function () {
+  const slug = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/\[|\]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "zsh";
+  // fiches projets : chaque partie (titre h2 + contenu) devient une fenêtre
+  document.querySelectorAll(".page").forEach((page) => {
+    [...page.querySelectorAll(":scope > h2")].forEach((h2) => {
+      const win = document.createElement("div");
+      win.className = "term-doc";
+      h2.before(win);
+      let n = h2;
+      const group = [];
+      while (n && !(n !== h2 && n.tagName === "H2")) { group.push(n); n = n.nextElementSibling; }
+      group.forEach((g) => win.appendChild(g));
+    });
+  });
+  document.querySelectorAll(".card, .callout, .contact-box, .meta, .term-doc").forEach((el) => {
+    if (el.classList.contains("term")) return;
+    const section = el.closest("section[id]");
+    const h = el.querySelector("h2, h3");
+    const page = location.pathname.split("/").pop().replace(".html", "") || "index";
+    const dir = section ? section.id : page;
+    const name = h ? slug(h.textContent) : (el.classList.contains("meta") ? "infos" : el.classList.contains("callout") ? "problematique" : "notes");
+    const body = document.createElement("div");
+    body.className = "term-body";
+    while (el.firstChild) body.appendChild(el.firstChild);
+    const bar = document.createElement("div");
+    bar.className = "term-bar";
+    bar.innerHTML = '<span class="term-dots"><i></i><i></i><i></i></span>';
+    const title = document.createElement("span");
+    title.className = "term-title";
+    title.textContent = `killian@sisr: ~/${dir}/${name}`;
+    bar.appendChild(title);
+    el.append(bar, body);
+    el.classList.add("term");
+  });
+})();
