@@ -12,10 +12,12 @@
       var m = document.cookie.match(/(?:^|; )theme=(light|dark)/);
       var t = m ? m[1] : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
       document.documentElement.setAttribute("data-theme", t);
+      var l = document.cookie.match(/(?:^|; )lang=(fr|en)/);
+      if (l) document.documentElement.setAttribute("lang", l[1]);
     })();
   </script>
   <link rel="preload" href="../assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=16">
+  <link rel="stylesheet" href="../css/style.css?v=17">
 </head>
 <body>
   <header>
@@ -130,10 +132,11 @@
       <p><strong>Éditeur :</strong> Killian Da Costa Macedo, étudiant en BTS SIO — kdacostamacedo@gmail.com</p>
       <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée personnelle et n'utilise aucun cookie de suivi ni de publicité.</p>
-      <p><strong>Cookies :</strong> deux cookies fonctionnels peuvent être déposés, uniquement dans ton navigateur : <code>theme</code> (mode clair ou sombre choisi, conservé 1 an) et <code>cookies_choix</code> (ta réponse au bandeau cookies, conservée 6 mois). Ils ne sont transmis à personne. Si tu refuses, le cookie <code>theme</code> n'est pas enregistré : le mode choisi ne vaut que pour la visite en cours.</p>
+      <p><strong>Cookies :</strong> trois cookies fonctionnels peuvent être déposés, uniquement dans ton navigateur : <code>theme</code> (mode clair ou sombre, conservé 1 an), <code>lang</code> (langue choisie, conservé 1 an) et <code>cookies_choix</code> (ta réponse au bandeau cookies, conservée 6 mois). Ils ne sont transmis à personne. Si tu refuses, les cookies <code>theme</code> et <code>lang</code> ne sont pas enregistrés : tes choix ne valent que pour la visite en cours.</p>
       <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
     </div>
   </div>
-  <script src="../js/main.js?v=16"></script>
+  <script src="../js/i18n-en.js?v=17"></script>
+  <script src="../js/main.js?v=17"></script>
 </body>
 </html>

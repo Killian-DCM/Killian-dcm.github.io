@@ -204,7 +204,7 @@ function deleteCookie(name) {
     <img src="${img}" alt="">
     <div>
       <h4>Un cookie ?</h4>
-      <p>Aucun cookie de suivi ni de publicité ici. Ce site utilise seulement un cookie <strong>theme</strong> pour retenir ton choix de mode clair ou sombre (1 an), et un cookie pour retenir ta réponse à ce message (6 mois). Si tu refuses, ton mode ne sera pas mémorisé.</p>
+      <p>Aucun cookie de suivi ni de publicité ici. Ce site utilise seulement des cookies <strong>theme</strong> et <strong>lang</strong> pour retenir ton mode clair ou sombre et ta langue (1 an), et un cookie pour retenir ta réponse à ce message (6 mois). Si tu refuses, ces choix ne seront pas mémorisés.</p>
       <button class="btn" data-choice="ok">Accepter</button>
       <button class="btn ghost" data-choice="refus">Refuser</button>
     </div>`;
@@ -214,8 +214,11 @@ function deleteCookie(name) {
     b.addEventListener("click", () => {
       const choice = b.dataset.choice;
       setCookie("cookies_choix", choice, 182);
-      if (choice === "refus") deleteCookie("theme");
-      else setCookie("theme", document.documentElement.getAttribute("data-theme"), 365);
+      if (choice === "refus") { deleteCookie("theme"); deleteCookie("lang"); }
+      else {
+        setCookie("theme", document.documentElement.getAttribute("data-theme"), 365);
+        setCookie("lang", document.documentElement.getAttribute("lang") || "fr", 365);
+      }
       box.classList.remove("show");
       setTimeout(() => box.remove(), 600);
     })
@@ -280,7 +283,7 @@ function deleteCookie(name) {
     keys.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
     keys = keys.slice(-10);
     const typed = keys.filter((k) => k.length === 1).join("");
-    if (typed.endsWith("noel") || keys.join(",") === KONAMI.join(",")) { keys = []; toggle(); }
+    if (typed.endsWith("noel") || typed.endsWith("xmas") || keys.join(",") === KONAMI.join(",")) { keys = []; toggle(); }
     if (e.key === "Escape" && root.classList.contains("xmas")) stop();
   });
   const at = document.querySelector(".logo span");
@@ -499,4 +502,92 @@ function deleteCookie(name) {
   });
   document.addEventListener("mousedown", () => el.classList.add("fire"));
   document.addEventListener("mouseup", () => setTimeout(() => el.classList.remove("fire"), 60));
+})();
+
+
+// ===================== Traduction français / anglais =====================
+(function () {
+  const EN = window.I18N_EN || {};
+  const ATTRS = ["aria-label", "title", "alt"];
+  const origText = new WeakMap();            // texte français d'origine de chaque nœud
+  let lang = "fr";
+
+  function trText(node) {
+    if (!origText.has(node)) origText.set(node, node.nodeValue);
+    const fr = origText.get(node);
+    if (lang === "fr") { if (node.nodeValue !== fr) node.nodeValue = fr; return; }
+    const key = fr.trim();
+    const en = EN[key];
+    if (en !== undefined) {
+      const out = fr.replace(key, en);
+      if (node.nodeValue !== out) node.nodeValue = out;
+    }
+  }
+  function trAttrs(el) {
+    ATTRS.forEach((a) => {
+      if (!el.hasAttribute(a)) return;
+      const store = "data-fr-" + a;
+      if (!el.hasAttribute(store)) el.setAttribute(store, el.getAttribute(a));
+      const fr = el.getAttribute(store);
+      el.setAttribute(a, lang === "en" && EN[fr] !== undefined ? EN[fr] : fr);
+    });
+  }
+  function translate(rootNode) {
+    const w = document.createTreeWalker(rootNode, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let n = rootNode.nodeType === 1 ? rootNode : w.nextNode();
+    while (n) {
+      if (n.nodeType === 3) { if (!n.parentElement.closest("script, style, code, pre")) trText(n); }
+      else trAttrs(n);
+      n = w.nextNode();
+    }
+  }
+  const frTitle = document.title;
+  const meta = document.querySelector('meta[name="description"]');
+  const frDesc = meta ? meta.content : "";
+
+  function apply(newLang, save) {
+    lang = newLang;
+    document.documentElement.setAttribute("lang", lang);
+    translate(document.body);
+    document.title = lang === "en" && EN[frTitle] ? EN[frTitle] : frTitle;
+    if (meta) meta.content = lang === "en" && EN[frDesc] ? EN[frDesc] : frDesc;
+    if (btn) {
+      btn.setAttribute("aria-label", lang === "en" ? "Passer le site en français" : "Switch the site to English");
+      btn.title = lang === "en" ? "Français" : "English";
+      btn.dataset.lang = lang;
+    }
+    if (save && getCookie("cookies_choix") !== "refus") setCookie("lang", lang, 365);
+  }
+
+  // éléments ajoutés plus tard (bandeau cookies, mode Noël…) : traduits automatiquement
+  new MutationObserver((muts) => {
+    if (lang !== "en") return;
+    muts.forEach((m) => m.addedNodes.forEach((n) => {
+      if (n.nodeType === 3) { if (!n.parentElement || !n.parentElement.closest("script, style, code, pre")) trText(n); }
+      else if (n.nodeType === 1) translate(n);
+    }));
+  }).observe(document.body, { childList: true, subtree: true });
+
+  // ----- Bouton drapeaux -----
+  const FR = '<svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg>';
+  let stripes = "";
+  for (let i = 0; i < 13; i++) stripes += `<rect y="${(i * 20 / 13).toFixed(3)}" width="30" height="${(20 / 13).toFixed(3)}" fill="${i % 2 ? "#fff" : "#B22234"}"/>`;
+  let stars = "";
+  for (let r = 0; r < 5; r++) for (let c = 0; c < (r % 2 ? 5 : 6); c++)
+    stars += `<circle cx="${(1.1 + c * 2.1 + (r % 2 ? 1.05 : 0)).toFixed(2)}" cy="${(1.2 + r * 2.1).toFixed(2)}" r=".45" fill="#fff"/>`;
+  const US = `<svg class="flag" viewBox="0 0 30 20" aria-hidden="true">${stripes}<rect width="13" height="10.77" fill="#3C3B6E"/>${stars}</svg>`;
+
+  const nav = document.querySelector(".nav");
+  let btn = null;
+  if (nav) {
+    btn = document.createElement("button");
+    btn.className = "lang-toggle";
+    btn.innerHTML = `<span class="opt fr">${FR}<b>FR</b></span><span class="opt en">${US}<b>EN</b></span>`;
+    const theme = nav.querySelector(".theme-toggle");
+    theme ? nav.insertBefore(btn, theme) : nav.appendChild(btn);
+    btn.addEventListener("click", () => apply(lang === "fr" ? "en" : "fr", true));
+  }
+
+  const saved = getCookie("lang");
+  apply(saved === "en" ? "en" : "fr", false);
 })();
