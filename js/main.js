@@ -471,3 +471,32 @@ function deleteCookie(name) {
     setTimeout(() => a.ctx.close(), 400);
   }
 })();
+
+// ----- Curseur viseur -----
+(function () {
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+  const el = document.createElement("div");
+  el.className = "reticle";
+  el.innerHTML = `
+    <svg viewBox="0 0 34 34" fill="none" stroke-linecap="round">
+      <defs>
+        <linearGradient id="retGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="34" y2="34">
+          <stop offset="0" style="stop-color: var(--violet)"/><stop offset="1" style="stop-color: var(--neon)"/>
+        </linearGradient>
+      </defs>
+      <circle class="ring" cx="17" cy="17" r="11" stroke="url(#retGrad)" stroke-width="1.8"/>
+      <circle cx="17" cy="17" r="1.8" fill="#fff"/>
+    </svg>`;
+  document.body.appendChild(el);
+  document.documentElement.classList.add("reticle-on");
+  document.addEventListener("mousemove", (e) => {
+    el.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+    el.classList.add("on");
+  });
+  document.addEventListener("mouseleave", () => el.classList.remove("on"));
+  document.addEventListener("mouseover", (e) => {
+    el.classList.toggle("target", !!e.target.closest("a, button, [data-filter], .theme-toggle"));
+  });
+  document.addEventListener("mousedown", () => el.classList.add("fire"));
+  document.addEventListener("mouseup", () => setTimeout(() => el.classList.remove("fire"), 60));
+})();
