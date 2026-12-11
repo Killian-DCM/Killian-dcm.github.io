@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serveur WordPress sur pile LAMP | Killian — BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Killian, étudiant en BTS SIO option SISR en alternance : réseaux, systèmes, sécurité.">
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="../index.html#accueil" class="logo">killian<span>@</span>sisr</a>
+      <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+      <ul>
+        <li><a href="../index.html#accueil">Accueil</a></li>
+        <li><a href="../index.html#parcours">Parcours</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#projets">Projets</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#certifications">Certifications</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container page">
+      <p><a href="../index.html#projets">&larr; Retour aux projets</a></p>
+      <h1>Serveur WordPress sur pile LAMP</h1>
+
+      <div class="meta">
+        <p><strong>Cadre :</strong> Formation — TP</p>
+        <p><strong>Période :</strong> [DATES]</p>
+        <p><strong>Travail :</strong> Individuel</p>
+      </div>
+
+      <h2>Contexte et besoin</h2>
+      <p>L'organisation souhaite héberger elle-même son site web. Il faut installer un serveur web complet et y déployer WordPress.</p>
+
+      <h2>Objectifs</h2>
+      <ul class="list">
+        <li>Installer Apache, MySQL et PHP sur Ubuntu Server</li>
+        <li>Créer la base de données et l'utilisateur WordPress</li>
+        <li>Déployer et configurer WordPress</li>
+        <li>Administrer le serveur à distance en SSH</li>
+      </ul>
+
+      <h2>Environnement technique</h2>
+      <ul class="list">
+        <li>Ubuntu Server [version] (VM VMware)</li>
+        <li>Apache 2, MySQL 8, PHP [version]</li>
+        <li>WordPress [version]</li>
+        <li>Accès SSH</li>
+      </ul>
+
+      <h2>Schéma</h2>
+      <figure>
+        <div class="placeholder">Remplace ce bloc par ton schéma :<br><code>&lt;img src="../assets/img/wordpress-lamp-schema.png" alt="Schéma Serveur WordPress sur pile LAMP"&gt;</code></div>
+        <figcaption>Schéma de l'infrastructure</figcaption>
+      </figure>
+
+      <h2>Étapes de réalisation</h2>
+      <h3>1. Installation de la pile LAMP</h3>
+      <p>Installation des paquets Apache, MySQL et PHP, puis vérification de chaque service.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/lamp-install.png</code></div>
+      </figure>
+      <pre>sudo apt update
+sudo apt install apache2 mysql-server php libapache2-mod-php php-mysql</pre>
+      <h3>2. Base de données</h3>
+      <p>Création de la base et d'un utilisateur dédié à WordPress avec les droits nécessaires.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/lamp-mysql.png</code></div>
+      </figure>
+      <h3>3. Déploiement de WordPress</h3>
+      <p>Téléchargement de WordPress, configuration de wp-config.php et installation via le navigateur.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/lamp-wordpress.png</code></div>
+      </figure>
+
+
+      <h2>Difficultés rencontrées et solutions</h2>
+      <ul class="list">
+        <li>Connexion SSH bloquée par la politique réseau de l'école (VMnet8 désactivé) : [solution]</li>
+        <li>Diagnostic limité sur un poste école sans droits administrateur : [solution]</li>
+        <li>Incompatibilité du plugin d'authentification de MySQL 8 avec WordPress : [solution]</li>
+      </ul>
+
+      <h2>Compétences mobilisées</h2>
+      <table>
+        <thead><tr><th>Compétence E5</th><th>Mobilisée</th></tr></thead>
+        <tbody>
+            <tr><td>Gérer le patrimoine informatique</td><td class='ok'></td></tr>
+            <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td class='ok'>✔</td></tr>
+            <tr><td>Développer la présence en ligne de l'organisation</td><td class='ok'>✔</td></tr>
+            <tr><td>Travailler en mode projet</td><td class='ok'></td></tr>
+            <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class='ok'>✔</td></tr>
+            <tr><td>Organiser son développement professionnel</td><td class='ok'></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Documents et productions</h2>
+      <ul class="list">
+        <li><a href="../assets/docs/lamp-procedure.pdf" target="_blank">Procédure d'installation (PDF)</a></li>
+      </ul>
+
+      <h2>Bilan</h2>
+      <div class="todo">À compléter : ce que tu as appris, ce que tu améliorerais (2–3 phrases).</div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Killian [NOM] · BTS SIO option SISR · <button data-open-modal>Mentions légales</button></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="mentions" role="dialog" aria-modal="true" aria-labelledby="mentions-titre">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Fermer">&times;</button>
+      <h3 id="mentions-titre">Mentions légales</h3>
+      <p><strong>Éditeur :</strong> Killian [NOM], étudiant en BTS SIO — [ton.email@exemple.fr]</p>
+      <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise aucun cookie de suivi.</p>
+      <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
+    </div>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

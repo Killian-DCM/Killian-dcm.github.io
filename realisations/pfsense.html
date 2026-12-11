@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pare-feu pfSense sous VMware | Killian — BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Killian, étudiant en BTS SIO option SISR en alternance : réseaux, systèmes, sécurité.">
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="../index.html#accueil" class="logo">killian<span>@</span>sisr</a>
+      <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+      <ul>
+        <li><a href="../index.html#accueil">Accueil</a></li>
+        <li><a href="../index.html#parcours">Parcours</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#projets">Projets</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#certifications">Certifications</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container page">
+      <p><a href="../index.html#projets">&larr; Retour aux projets</a></p>
+      <h1>Pare-feu pfSense sous VMware</h1>
+
+      <div class="meta">
+        <p><strong>Cadre :</strong> Formation — TP</p>
+        <p><strong>Période :</strong> [DATES]</p>
+        <p><strong>Travail :</strong> Individuel</p>
+      </div>
+
+      <h2>Contexte et besoin</h2>
+      <p>Une petite structure souhaite protéger son réseau interne et contrôler les flux entre Internet et ses machines. Il faut mettre en place un pare-feu/routeur qui sépare le réseau local (LAN) du réseau extérieur (WAN) et permet aux postes du LAN d'accéder à Internet via NAT.</p>
+
+      <h2>Objectifs</h2>
+      <ul class="list">
+        <li>Installer et configurer pfSense comme routeur/pare-feu</li>
+        <li>Séparer le réseau en deux zones : WAN et LAN</li>
+        <li>Permettre au client et au serveur web du LAN d'accéder à l'extérieur (NAT)</li>
+        <li>Définir des règles de filtrage et vérifier leur bon fonctionnement</li>
+      </ul>
+
+      <h2>Environnement technique</h2>
+      <ul class="list">
+        <li>Hyperviseur : VMware Workstation</li>
+        <li>VM 1 : pfSense [version] — 2 cartes réseau (WAN en NAT, LAN en host-only)</li>
+        <li>VM 2 : serveur web [OS / service]</li>
+        <li>VM 3 : poste client [OS]</li>
+        <li>Plan d'adressage : LAN [192.168.x.0/24] — passerelle pfSense [192.168.x.1]</li>
+      </ul>
+
+      <h2>Schéma</h2>
+      <figure>
+        <div class="placeholder">Remplace ce bloc par ton schéma :<br><code>&lt;img src="../assets/img/pfsense-schema.png" alt="Schéma Pare-feu pfSense sous VMware"&gt;</code></div>
+        <figcaption>Schéma de l'infrastructure</figcaption>
+      </figure>
+
+      <h2>Étapes de réalisation</h2>
+      <h3>1. Création des machines virtuelles</h3>
+      <p>Création des 3 VM et affectation des cartes réseau : la carte WAN de pfSense en NAT, la carte LAN et les autres VM en host-only.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/pfsense-vm.png</code></div>
+      </figure>
+      <h3>2. Installation de pfSense</h3>
+      <p>Installation depuis l'ISO, choix du partitionnement, puis affectation des interfaces WAN (em0) et LAN (em1) depuis la console.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/pfsense-install.png</code></div>
+      </figure>
+      <h3>3. Configuration des interfaces et du DHCP</h3>
+      <p>Adressage de l'interface LAN, activation du serveur DHCP pour distribuer les adresses aux machines du LAN.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/pfsense-interfaces.png</code></div>
+      </figure>
+      <h3>4. Règles de pare-feu et NAT</h3>
+      <p>Vérification du NAT sortant et création des règles de filtrage (ex. : autoriser HTTP/HTTPS et DNS depuis le LAN, bloquer le reste).</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/pfsense-regles.png</code></div>
+      </figure>
+      <h3>5. Tests</h3>
+      <p>Tests depuis le client : obtention d'une adresse DHCP, ping de la passerelle, accès Internet et au serveur web. Vérification des journaux du pare-feu.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/pfsense-tests.png</code></div>
+      </figure>
+
+      <h3>Exemple de règles mises en place</h3>
+      <table>
+        <thead><tr><th>Interface</th><th>Action</th><th>Source</th><th>Destination</th><th>Port</th></tr></thead>
+        <tbody>
+          <tr><td>LAN</td><td>Autoriser</td><td>LAN net</td><td>any</td><td>80, 443</td></tr>
+          <tr><td>LAN</td><td>Autoriser</td><td>LAN net</td><td>any</td><td>53 (DNS)</td></tr>
+          <tr><td>LAN</td><td>Bloquer</td><td>any</td><td>any</td><td>*</td></tr>
+        </tbody>
+      </table>
+      <div class="todo">Adapte ce tableau à tes vraies règles.</div>
+
+      <h2>Difficultés rencontrées et solutions</h2>
+      <ul class="list">
+        <li>Erreurs de partitionnement lors de l'installation de pfSense : [solution appliquée]</li>
+        <li>Mauvaise configuration des cartes réseau des VM empêchant le routage WAN/LAN, sans pouvoir modifier le Virtual Network Editor de VMware (consigne du TP) : [solution appliquée]</li>
+      </ul>
+
+      <h2>Compétences mobilisées</h2>
+      <table>
+        <thead><tr><th>Compétence E5</th><th>Mobilisée</th></tr></thead>
+        <tbody>
+            <tr><td>Gérer le patrimoine informatique</td><td class='ok'>✔</td></tr>
+            <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td class='ok'>✔</td></tr>
+            <tr><td>Développer la présence en ligne de l'organisation</td><td class='ok'></td></tr>
+            <tr><td>Travailler en mode projet</td><td class='ok'></td></tr>
+            <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class='ok'>✔</td></tr>
+            <tr><td>Organiser son développement professionnel</td><td class='ok'>✔</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Documents et productions</h2>
+      <ul class="list">
+        <li><a href="../assets/docs/pfsense-compte-rendu.pdf" target="_blank">Compte rendu du TP (PDF)</a></li>
+        <li><a href="../assets/docs/pfsense-procedure.pdf" target="_blank">Procédure d'installation (PDF)</a></li>
+      </ul>
+
+      <h2>Bilan</h2>
+      <div class="todo">À compléter : ce que tu as appris, ce que tu améliorerais (2–3 phrases).</div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Killian [NOM] · BTS SIO option SISR · <button data-open-modal>Mentions légales</button></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="mentions" role="dialog" aria-modal="true" aria-labelledby="mentions-titre">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Fermer">&times;</button>
+      <h3 id="mentions-titre">Mentions légales</h3>
+      <p><strong>Éditeur :</strong> Killian [NOM], étudiant en BTS SIO — [ton.email@exemple.fr]</p>
+      <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise aucun cookie de suivi.</p>
+      <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
+    </div>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>

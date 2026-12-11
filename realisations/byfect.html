@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réseau de l'entreprise BYFECT | Killian — BTS SIO SISR</title>
+  <meta name="description" content="Portfolio de Killian, étudiant en BTS SIO option SISR en alternance : réseaux, systèmes, sécurité.">
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="container nav">
+      <a href="../index.html#accueil" class="logo">killian<span>@</span>sisr</a>
+      <button class="burger" aria-label="Ouvrir le menu">&#9776;</button>
+      <ul>
+        <li><a href="../index.html#accueil">Accueil</a></li>
+        <li><a href="../index.html#parcours">Parcours</a></li>
+        <li><a href="../index.html#competences">Compétences</a></li>
+        <li><a href="../index.html#projets">Projets</a></li>
+        <li><a href="../index.html#veille">Veille</a></li>
+        <li><a href="../index.html#certifications">Certifications</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container page">
+      <p><a href="../index.html#projets">&larr; Retour aux projets</a></p>
+      <h1>Réseau de l'entreprise BYFECT</h1>
+
+      <div class="meta">
+        <p><strong>Cadre :</strong> Formation — cas d'entreprise fictive</p>
+        <p><strong>Période :</strong> [DATES]</p>
+        <p><strong>Travail :</strong> [Individuel / en équipe]</p>
+      </div>
+
+      <h2>Contexte et besoin</h2>
+      <p>L'entreprise fictive BYFECT dispose d'un réseau à plat, sans segmentation. Il faut le faire évoluer vers une architecture segmentée et plus sûre.</p>
+
+      <h2>Objectifs</h2>
+      <ul class="list">
+        <li>Analyser le réseau existant (V2)</li>
+        <li>Concevoir une architecture segmentée en VLAN (V3)</li>
+        <li>Mettre en place le routage inter-VLAN et le DHCP</li>
+        <li>Rédiger un compte rendu</li>
+      </ul>
+
+      <h2>Environnement technique</h2>
+      <ul class="list">
+        <li>Cisco Packet Tracer [version]</li>
+        <li>VLAN, 802.1Q, router-on-a-stick</li>
+        <li>VLSM, DHCP</li>
+      </ul>
+
+      <h2>Schéma</h2>
+      <figure>
+        <div class="placeholder">Remplace ce bloc par ton schéma :<br><code>&lt;img src="../assets/img/byfect-schema.png" alt="Schéma Réseau de l'entreprise BYFECT"&gt;</code></div>
+        <figcaption>Schéma de l'infrastructure</figcaption>
+      </figure>
+
+      <h2>Étapes de réalisation</h2>
+      <h3>1. Version 2 : réseau à plat</h3>
+      <p>État initial et limites (pas de séparation des services, domaine de diffusion unique).</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/byfect-v2.png</code></div>
+      </figure>
+      <h3>2. Version 3 : segmentation en VLAN</h3>
+      <p>Création des VLAN par service, plan d'adressage VLSM, routage inter-VLAN et DHCP.</p>
+      <figure>
+        <div class="placeholder">Capture : <code>../assets/img/byfect-v3.png</code></div>
+      </figure>
+
+
+      <h2>Difficultés rencontrées et solutions</h2>
+      <ul class="list">
+        <li>[Difficulté rencontrée] : [solution]</li>
+      </ul>
+
+      <h2>Compétences mobilisées</h2>
+      <table>
+        <thead><tr><th>Compétence E5</th><th>Mobilisée</th></tr></thead>
+        <tbody>
+            <tr><td>Gérer le patrimoine informatique</td><td class='ok'>✔</td></tr>
+            <tr><td>Répondre aux incidents et aux demandes d'assistance et d'évolution</td><td class='ok'></td></tr>
+            <tr><td>Développer la présence en ligne de l'organisation</td><td class='ok'></td></tr>
+            <tr><td>Travailler en mode projet</td><td class='ok'>✔</td></tr>
+            <tr><td>Mettre à disposition des utilisateurs un service informatique</td><td class='ok'>✔</td></tr>
+            <tr><td>Organiser son développement professionnel</td><td class='ok'></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Documents et productions</h2>
+      <ul class="list">
+        <li><a href="../assets/docs/byfect-compte-rendu-v3.pdf" target="_blank">Compte rendu V3 (PDF)</a></li>
+        <li><a href="../assets/docs/byfect-v3.pkt" target="_blank">Fichier Packet Tracer (.pkt)</a></li>
+      </ul>
+
+      <h2>Bilan</h2>
+      <div class="todo">À compléter : ce que tu as appris, ce que tu améliorerais (2–3 phrases).</div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> Killian [NOM] · BTS SIO option SISR · <button data-open-modal>Mentions légales</button></p>
+    </div>
+  </footer>
+
+  <div class="modal" id="mentions" role="dialog" aria-modal="true" aria-labelledby="mentions-titre">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Fermer">&times;</button>
+      <h3 id="mentions-titre">Mentions légales</h3>
+      <p><strong>Éditeur :</strong> Killian [NOM], étudiant en BTS SIO — [ton.email@exemple.fr]</p>
+      <p><strong>Hébergement :</strong> GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée et n'utilise aucun cookie de suivi.</p>
+      <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
+    </div>
+  </div>
+  <script src="../js/main.js"></script>
+</body>
+</html>
