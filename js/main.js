@@ -144,8 +144,8 @@ if (fine && !calm) {
       const p = i / points.length;               // position dans la traînée
       // dégradé de la queue vers la tête (violet → bleu, ou vert → rouge en mode Noël)
       const xm = document.documentElement.classList.contains("xmas");
-      const from = xm ? [46, 204, 113] : [167, 139, 250];
-      const to = xm ? [255, 64, 87] : [61, 123, 255];
+      const from = xm ? [46, 204, 113] : [255, 154, 77];   // orange (queue)
+      const to = xm ? [255, 64, 87] : [255, 62, 154];      // rose (tête)
       const r = Math.round(from[0] + (to[0] - from[0]) * p);
       const g = Math.round(from[1] + (to[1] - from[1]) * p);
       const bl = Math.round(from[2] + (to[2] - from[2]) * p);
