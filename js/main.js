@@ -375,7 +375,10 @@ function deleteCookie(name) {
         t.y += t.vy * dt; t.phase += t.sway * dt; t.rot += t.vr * dt;
         const x = t.x + Math.sin(t.phase) * 22;
         if (t.y - t.s > innerHeight) trees[i] = newTree(false);
-        t.kind ? drawFlake(x, t.y, t.s * .35, t.a) : drawTree(x, t.y, t.s, t.rot, t.a);
+        if (t.kind === 1) drawFlake(x, t.y, t.s * .35, t.a);
+        else if (t.kind === 2) drawCane(x, t.y, t.s * 1.3, t.rot, t.a);
+        else if (t.kind === 3) drawSanta(x, t.y, t.s * 1.8, t.rot * .5, Math.max(t.a, .85));
+        else drawTree(x, t.y, t.s, t.rot, t.a);
       });
       raf = requestAnimationFrame(loop);
     };
@@ -387,7 +390,8 @@ function deleteCookie(name) {
       x: Math.random() * innerWidth, y: anywhere ? Math.random() * innerHeight - innerHeight : -40,
       s, vy: 30 + Math.random() * 50 + s, sway: .6 + Math.random() * 1.2, phase: Math.random() * 6.28,
       rot: (Math.random() - .5) * .6, vr: (Math.random() - .5) * .8, a: .55 + Math.random() * .4,
-      kind: Math.random() < .3 ? 1 : 0, // 30 % de flocons de neige
+      // 40 % sapins, 25 % flocons, 20 % sucres d'orge, 15 % pères Noël
+      kind: (() => { const r = Math.random(); return r < .4 ? 0 : r < .65 ? 1 : r < .85 ? 2 : 3; })(),
     };
   }
   function drawTree(x, y, s, rot, a) {
@@ -416,6 +420,67 @@ function deleteCookie(name) {
     }
     ctx.closePath(); ctx.fill();
   }
+  // Sucre d'orge : crosse rayée rouge et blanc
+  function drawCane(x, y, s, rot, a) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha = a;
+    const w = s * .22;
+    const path = () => {
+      ctx.beginPath();
+      ctx.moveTo(s * .25, s * .9);                       // bas du bâton
+      ctx.lineTo(s * .25, -s * .35);                     // montée
+      ctx.arc(0, -s * .35, s * .25, 0, Math.PI, true);   // crosse
+    };
+    ctx.lineCap = "round"; ctx.lineWidth = w;
+    ctx.shadowColor = "rgba(255, 64, 87, .8)"; ctx.shadowBlur = 8;
+    ctx.strokeStyle = "#ffffff"; path(); ctx.stroke();
+    ctx.shadowBlur = 0;
+    ctx.setLineDash([w * .9, w * .9]);                   // rayures rouges
+    ctx.strokeStyle = "#e3263f"; path(); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.restore();
+  }
+
+  // Tête de père Noël : bonnet, visage, barbe
+  function drawSanta(x, y, s, rot, a) {
+    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha = a;
+    ctx.shadowColor = "rgba(255, 255, 255, .6)"; ctx.shadowBlur = 6;
+    // barbe
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath();
+    ctx.moveTo(-s * .5, s * .05);
+    ctx.quadraticCurveTo(-s * .5, s * .75, 0, s * .8);
+    ctx.quadraticCurveTo(s * .5, s * .75, s * .5, s * .05);
+    ctx.closePath(); ctx.fill();
+    ctx.shadowBlur = 0;
+    // visage
+    ctx.fillStyle = "#f6c7a8";
+    ctx.beginPath(); ctx.ellipse(0, 0, s * .36, s * .28, 0, 0, 6.283); ctx.fill();
+    // moustache
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.ellipse(-s * .13, s * .18, s * .15, s * .08, -.3, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(s * .13, s * .18, s * .15, s * .08, .3, 0, 6.283); ctx.fill();
+    // nez et yeux
+    ctx.fillStyle = "#e86a6a";
+    ctx.beginPath(); ctx.arc(0, s * .08, s * .07, 0, 6.283); ctx.fill();
+    ctx.fillStyle = "#2b1a12";
+    ctx.beginPath(); ctx.arc(-s * .12, -s * .04, s * .035, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.arc(s * .12, -s * .04, s * .035, 0, 6.283); ctx.fill();
+    // bonnet rouge
+    ctx.shadowColor = "rgba(255, 64, 87, .8)"; ctx.shadowBlur = 8;
+    ctx.fillStyle = "#e3263f";
+    ctx.beginPath();
+    ctx.moveTo(-s * .4, -s * .18);
+    ctx.quadraticCurveTo(-s * .1, -s * .95, s * .55, -s * .6);
+    ctx.lineTo(s * .4, -s * .18);
+    ctx.closePath(); ctx.fill();
+    ctx.shadowBlur = 0;
+    // bord blanc et pompon
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.ellipse(0, -s * .2, s * .44, s * .1, 0, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.arc(s * .55, -s * .6, s * .1, 0, 6.283); ctx.fill();
+    ctx.restore();
+  }
+
   function drawFlake(x, y, r, a) {
     ctx.save(); ctx.globalAlpha = a * .8; ctx.fillStyle = "#ffffff";
     ctx.shadowColor = "rgba(255,255,255,.9)"; ctx.shadowBlur = 6;
