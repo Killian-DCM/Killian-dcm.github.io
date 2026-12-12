@@ -127,30 +127,59 @@ if (fine && !calm) {
   addEventListener("resize", resize);
 
   const root = document.documentElement;
-  const points = [];          // positions récentes du curseur
-  const LIFE = 380;           // durée de vie d'un point (ms)
+  const sparks = [];          // étincelles
+  const MAX_SPARKS = 80;
+  // une seule teinte (rose) avec des nuances plus claires, rouge et blanc en mode Noël
+  const color = () => {
+    const xm = root.classList.contains("xmas");
+    const r = Math.random();
+    if (xm) return r < .6 ? [255, 64, 87] : [255, 235, 235];
+    return r < .7 ? [255, 62, 154] : [255, 170, 205];
+  };
+  function spawn(x, y, vx, vy, life, size) {
+    if (sparks.length >= MAX_SPARKS) sparks.shift();
+    sparks.push({ x, y, vx, vy, t: performance.now(), life, size, c: color() });
+  }
+
+  let lx = null, ly = null, acc = 0;
   document.addEventListener("mousemove", (e) => {
-    points.push({ x: e.clientX, y: e.clientY, t: performance.now() });
+    const x = e.clientX, y = e.clientY;
+    if (lx !== null) {
+      const dx = x - lx, dy = y - ly;
+      acc += Math.hypot(dx, dy);
+      // une étincelle tous les ~16 px parcourus, une seule à la fois
+      if (acc > 16) {
+        acc = 0;
+        const a = Math.random() * Math.PI * 2, sp = 8 + Math.random() * 20;
+        spawn(x, y, Math.cos(a) * sp - dx * .3, Math.sin(a) * sp - dy * .3, 400 + Math.random() * 300, 1.5 + Math.random() * 1.5);
+      }
+    }
+    lx = x; ly = y;
+  });
+  // petite gerbe au clic
+  document.addEventListener("mousedown", (e) => {
+    for (let i = 0; i < 10; i++) {
+      const a = (i / 10) * Math.PI * 2 + Math.random() * .3, sp = 90 + Math.random() * 90;
+      spawn(e.clientX, e.clientY, Math.cos(a) * sp, Math.sin(a) * sp, 450 + Math.random() * 200, 1.6 + Math.random() * 1.2);
+    }
   });
 
+  let last = performance.now();
   (function draw() {
     const now = performance.now();
-    while (points.length && now - points[0].t > LIFE) points.shift();
+    const dt = Math.min((now - last) / 1000, .05); last = now;
     ctx.clearRect(0, 0, innerWidth, innerHeight);
-    const xm = root.classList.contains("xmas");
-    const tail = xm ? [61, 220, 132] : [255, 154, 77];   // couleur au bout (orange / vert)
-    const head = xm ? [255, 64, 87] : [255, 62, 154];    // couleur près du curseur (rose / rouge)
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
-    ctx.shadowBlur = 8;
-    ctx.shadowColor = `rgba(${head}, .6)`;
-    for (let i = 1; i < points.length; i++) {
-      const a = points[i - 1], b = points[i];
-      const k = 1 - (now - b.t) / LIFE;        // 1 = récent, 0 = ancien
-      const c = tail.map((v, j) => Math.round(v + (head[j] - v) * k));
-      ctx.strokeStyle = `rgba(${c}, ${k * .85})`;
-      ctx.lineWidth = 3.5 * k;
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    ctx.shadowBlur = 6;
+    for (let i = sparks.length - 1; i >= 0; i--) {
+      const s = sparks[i];
+      const age = (now - s.t) / s.life;
+      if (age >= 1) { sparks.splice(i, 1); continue; }
+      s.vx *= 1 - 3 * dt; s.vy = s.vy * (1 - 3 * dt) + 40 * dt;   // ralentit et retombe un peu
+      s.x += s.vx * dt; s.y += s.vy * dt;
+      const k = 1 - age;
+      ctx.fillStyle = `rgba(${s.c}, ${k * .9})`;
+      ctx.shadowColor = `rgba(${s.c}, ${k * .8})`;
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.size * (.5 + .5 * k), 0, 6.283); ctx.fill();
     }
     ctx.shadowBlur = 0;
     requestAnimationFrame(draw);
