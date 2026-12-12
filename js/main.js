@@ -127,101 +127,31 @@ if (fine && !calm) {
   addEventListener("resize", resize);
 
   const root = document.documentElement;
-  const points = [];          // positions récentes du curseur (fine traînée)
-  const LIFE = 260;           // durée de vie de la traînée (ms)
-  const sparks = [];          // étincelles
-  const MAX_SPARKS = 160;
-  const PALETTE = {
-    base: [[255, 62, 154], [255, 154, 77], [255, 214, 170], [176, 92, 255], [63, 224, 208]],
-    xmas: [[255, 64, 87], [61, 220, 132], [255, 209, 102], [255, 255, 255]],
-  };
-  const pick = () => {
-    const pal = root.classList.contains("xmas") ? PALETTE.xmas : PALETTE.base;
-    // le rose et l'orange reviennent plus souvent que les couleurs d'accent
-    const r = Math.random();
-    return pal[r < .35 ? 0 : r < .65 ? 1 : 2 + Math.floor(Math.random() * (pal.length - 2))];
-  };
-  function spawn(x, y, vx, vy, life, size) {
-    if (sparks.length >= MAX_SPARKS) sparks.shift();
-    sparks.push({ x, y, vx, vy, t: performance.now(), life, size, c: pick(), star: Math.random() < .3, spin: Math.random() * 6.28 });
-  }
-
-  let lx = null, ly = null, acc = 0;
+  const points = [];          // positions récentes du curseur
+  const LIFE = 380;           // durée de vie d'un point (ms)
   document.addEventListener("mousemove", (e) => {
-    const x = e.clientX, y = e.clientY, now = performance.now();
-    points.push({ x, y, t: now });
-    if (lx !== null) {
-      const dx = x - lx, dy = y - ly, d = Math.hypot(dx, dy);
-      acc += d;
-      // une étincelle tous les ~9 px parcourus (max 3 par mouvement)
-      let n = 0;
-      while (acc > 9 && n < 3) {
-        acc -= 9; n++;
-        const a = Math.random() * Math.PI * 2, sp = 10 + Math.random() * 35;
-        spawn(x - dx * Math.random(), y - dy * Math.random(),
-              Math.cos(a) * sp - dx * .6, Math.sin(a) * sp - dy * .6,
-              500 + Math.random() * 450, 1.8 + Math.random() * 2.4);
-      }
-    }
-    lx = x; ly = y;
-  });
-  // petite gerbe d'étincelles au clic
-  document.addEventListener("mousedown", (e) => {
-    for (let i = 0; i < 16; i++) {
-      const a = (i / 16) * Math.PI * 2 + Math.random() * .3, sp = 110 + Math.random() * 150;
-      spawn(e.clientX, e.clientY, Math.cos(a) * sp, Math.sin(a) * sp, 550 + Math.random() * 300, 1.6 + Math.random() * 2);
-    }
+    points.push({ x: e.clientX, y: e.clientY, t: performance.now() });
   });
 
-  function drawStar(x, y, r, rot) {
-    ctx.beginPath();
-    for (let i = 0; i < 8; i++) {
-      const ang = rot + i * Math.PI / 4, rr = i % 2 ? r * .35 : r * 1.6;
-      ctx.lineTo(x + Math.cos(ang) * rr, y + Math.sin(ang) * rr);
-    }
-    ctx.closePath(); ctx.fill();
-  }
-
-  let last = performance.now();
   (function draw() {
     const now = performance.now();
-    const dt = Math.min((now - last) / 1000, .05); last = now;
-    const light = root.getAttribute("data-theme") === "light" && !root.classList.contains("xmas");
-    ctx.clearRect(0, 0, innerWidth, innerHeight);
-
-    // 1) fine traînée lumineuse
     while (points.length && now - points[0].t > LIFE) points.shift();
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
     const xm = root.classList.contains("xmas");
-    const head = xm ? [255, 64, 87] : [255, 62, 154];
+    const tail = xm ? [61, 220, 132] : [255, 154, 77];   // couleur au bout (orange / vert)
+    const head = xm ? [255, 64, 87] : [255, 62, 154];    // couleur près du curseur (rose / rouge)
     ctx.lineCap = "round";
-    ctx.shadowBlur = 10;
-    ctx.shadowColor = `rgb(${head})`;
+    ctx.lineJoin = "round";
+    ctx.shadowBlur = 8;
+    ctx.shadowColor = `rgba(${head}, .6)`;
     for (let i = 1; i < points.length; i++) {
       const a = points[i - 1], b = points[i];
-      const k = 1 - (now - b.t) / LIFE;
-      ctx.strokeStyle = `rgba(${head}, ${.6 * k})`;
-      ctx.lineWidth = .5 + 2.5 * k;
+      const k = 1 - (now - b.t) / LIFE;        // 1 = récent, 0 = ancien
+      const c = tail.map((v, j) => Math.round(v + (head[j] - v) * k));
+      ctx.strokeStyle = `rgba(${c}, ${k * .85})`;
+      ctx.lineWidth = 3.5 * k;
       ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
     }
-
-    // 2) étincelles : elles ralentissent, retombent un peu, scintillent puis s'éteignent
-    ctx.globalCompositeOperation = "source-over";
-    ctx.shadowBlur = 8;
-    for (let i = sparks.length - 1; i >= 0; i--) {
-      const s = sparks[i];
-      const age = (now - s.t) / s.life;
-      if (age >= 1) { sparks.splice(i, 1); continue; }
-      s.vx *= 1 - 2.2 * dt; s.vy = s.vy * (1 - 2.2 * dt) + 60 * dt;
-      s.x += s.vx * dt; s.y += s.vy * dt; s.spin += 4 * dt;
-      const k = 1 - age;
-      const twinkle = .75 + .25 * Math.sin(now / 45 + s.spin * 3);
-      ctx.fillStyle = `rgba(${s.c}, ${k * twinkle})`;
-      ctx.shadowColor = `rgba(${s.c}, ${k})`;
-      const r = s.size * (.4 + .6 * k);
-      if (s.star) drawStar(s.x, s.y, r, s.spin);
-      else { ctx.beginPath(); ctx.arc(s.x, s.y, r, 0, 6.283); ctx.fill(); }
-    }
-    ctx.globalCompositeOperation = "source-over";
     ctx.shadowBlur = 0;
     requestAnimationFrame(draw);
   })();
