@@ -1,1 +1,180 @@
-{"updated": null, "sources": [], "items": []}
+{
+ "updated": "2026-12-16T19:38:04+00:00",
+ "sources": [
+  "IT-Connect",
+  "Le Monde Informatique",
+  "LeMagIT",
+  "Korben",
+  "Siècle Digital"
+ ],
+ "items": [
+  {
+   "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
+   "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T16:27:52+00:00",
+   "excerpt": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme…"
+  },
+  {
+   "title": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T15:51:49+00:00",
+   "excerpt": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents…"
+  },
+  {
+   "title": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
+   "link": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
+   "source": "Siècle Digital",
+   "date": "2026-12-16T15:19:27+00:00",
+   "excerpt": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n’est pas…"
+  },
+  {
+   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+   "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+   "source": "IT-Connect",
+   "date": "2026-12-16T15:17:26+00:00",
+   "excerpt": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon …"
+  },
+  {
+   "title": "OpenAI veut que Washington puisse suspendre le développement des modèles d’IA jugés trop dangereux",
+   "link": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
+   "source": "Siècle Digital",
+   "date": "2026-12-16T15:16:41+00:00",
+   "excerpt": "Les entreprises d’IA multiplient les sorties, que ce soit au niveau des modèles ou des solutions pour gagner du temps en leur confiant des tâches laborieuses. Toutefois…"
+  },
+  {
+   "title": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T15:02:56+00:00",
+   "excerpt": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
+  },
+  {
+   "title": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
+   "link": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
+   "source": "Siècle Digital",
+   "date": "2026-12-16T15:00:11+00:00",
+   "excerpt": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le…"
+  },
+  {
+   "title": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T14:47:56+00:00",
+   "excerpt": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau…"
+  },
+  {
+   "title": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T14:34:30+00:00",
+   "excerpt": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction…"
+  },
+  {
+   "title": "Gemini franchit un nouveau cap et devient un véritable assistant personnel capable d’agir en toute autonomie",
+   "link": "https://siecledigital.fr/2026/12/16/gemini-franchit-un-nouveau-cap-et-devient-un-veritable-assistant-personnel-capable-dagir-en-toute-autonomie/",
+   "source": "Siècle Digital",
+   "date": "2026-12-16T14:29:15+00:00",
+   "excerpt": "Google vient de lancer le déploiement de son agent Gemini qui réalise des tâches en arrière-plan. C’est assez intéressant puisque vous pouvez continuer à utiliser votre…"
+  },
+  {
+   "title": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T13:34:04+00:00",
+   "excerpt": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM…"
+  },
+  {
+   "title": "Data Marketplace: Huwise organise la cohabitation des humains et des agents IA",
+   "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
+   "source": "LeMagIT",
+   "date": "2026-12-16T13:29:00+00:00",
+   "excerpt": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de…"
+  },
+  {
+   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+   "link": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+   "source": "LeMagIT",
+   "date": "2026-12-16T12:28:00+00:00",
+   "excerpt": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences."
+  },
+  {
+   "title": "Agents IA, comment les déployer sans casser son entreprise",
+   "link": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
+   "source": "LeMagIT",
+   "date": "2026-12-16T12:27:00+00:00",
+   "excerpt": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises…"
+  },
+  {
+   "title": "STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T11:40:59+00:00",
+   "excerpt": "Le fabricant franco-italien de semi-conducteurs étend son partenariat avec Amazon Web Services (AWS) avec un nouvel accord pluriannuel de plusieurs milliards de dollars…"
+  },
+  {
+   "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T11:30:32+00:00",
+   "excerpt": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance…"
+  },
+  {
+   "title": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T10:48:59+00:00",
+   "excerpt": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui…"
+  },
+  {
+   "title": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
+   "link": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-16T10:04:57+00:00",
+   "excerpt": "J'ai branché le TP-Link Archer 8 Ultra (BN800), l'un des premiers routeurs Wi-Fi 8, vendu 700 €, derrière une fibre 8 Gbit/s. Débits 10G, latence en 6 GHz, sécurité…"
+  },
+  {
+   "title": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T09:51:07+00:00",
+   "excerpt": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà…"
+  },
+  {
+   "title": "Zoom veut accélérer en Europe au-delà de la visioconférence",
+   "link": "https://www.lemondeinformatique.fr/it-direction/zoom-veut-accelerer-en-europe-au-dela-de-la-visioconference",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T08:00:00+00:00",
+   "excerpt": "L'éditeur américain entend renforcer sa présence sur le marché européen en élargissant son offre à la téléphonie, aux centres de contacts et à l'IA. Alex Shumway-Jones…"
+  },
+  {
+   "title": "Oracle engloutit 30,8 Md$ dans ses infrastructures IA en un trimestre",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T07:45:00+00:00",
+   "excerpt": "Porté par une croissance de 146 % de ses revenus dans les infrastructures cloud, Oracle accélère ses investissements dans les datacenters dédiés à l'intelligence…"
+  },
+  {
+   "title": "STMicroelectronics s'appuie sur les lasers d'Almae pour les datacenters IA",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-s-appuie-sur-les-lasers-d-almae-pour-les-datacenters-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-16T07:15:29+00:00",
+   "excerpt": "STMicroelectronics renforce ses activités dans la photonique avec les technologies laser et les capacités industrielles de la société française Almae Technologies. Le…"
+  },
+  {
+   "title": "IA : la communauté fait ses adieux à TensorFlow",
+   "link": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
+   "source": "LeMagIT",
+   "date": "2026-12-16T07:11:00+00:00",
+   "excerpt": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans…"
+  },
+  {
+   "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
+   "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
+   "source": "IT-Connect",
+   "date": "2026-12-16T06:29:00+00:00",
+   "excerpt": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria…"
+  }
+ ]
+}
