@@ -17,7 +17,7 @@
     })();
   </script>
   <link rel="preload" href="assets/fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=25">
+  <link rel="stylesheet" href="css/style.css?v=26">
 </head>
 <body>
   <header>
@@ -194,6 +194,13 @@
             <p>[Lien vers ta page ou ton PDF de synthèses.] <a href="assets/docs/veille.pdf" target="_blank">Voir la synthèse →</a></p>
           </div>
         </div>
+        <div class="card veille-live reveal">
+          <h3>Fil d'actualité IA en direct</h3>
+          <p class="vl-status" id="vl-status">Chargement du fil…</p>
+          <ul class="vl-list" id="vl-list"></ul>
+          <button class="vl-more" id="vl-more" hidden>Voir plus d'articles</button>
+          <p class="vl-note">Mis à jour automatiquement toutes les 3 heures à partir des flux RSS d'IT-Connect, Le Monde Informatique, LeMagIT, Korben et Siècle Digital. Les résumés sont ceux des éditeurs ; cliquez sur un titre pour lire l'article complet sur son site.</p>
+        </div>
       </div>
     </section>
 
@@ -244,7 +251,7 @@
       <p><strong>Propriété :</strong> les contenus (textes, schémas, captures) sont la propriété de leur auteur, sauf mention contraire.</p>
     </div>
   </div>
-  <script src="js/i18n-en.js?v=5"></script>
-  <script src="js/main.js?v=22"></script>
+  <script src="js/i18n-en.js?v=6"></script>
+  <script src="js/main.js?v=26"></script>
 </body>
 </html>

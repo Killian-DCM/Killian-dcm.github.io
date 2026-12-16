@@ -1,0 +1,39 @@
+name: Veille IA automatique
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"   # toutes les 3 heures
+  workflow_dispatch:          # lancement manuel depuis l'onglet Actions
+  push:
+    paths:
+      - "scripts/veille.py"
+      - ".github/workflows/veille.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Récupérer les articles IA
+        run: python scripts/veille.py
+      - name: Enregistrer les nouveaux articles
+        run: |
+          if git diff --quiet -- data/veille.json; then
+            echo "Rien de nouveau."
+          else
+            git config user.name "veille-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/veille.json
+            git commit -m "Veille IA : mise à jour automatique"
+            git push
+          fi

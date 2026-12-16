@@ -101,6 +101,11 @@ window.I18N_EN = {
   "[Lien vers ta page ou ton PDF de synthèses.]": "[Link to your summaries page or PDF.]",
   "Voir la synthèse →": "See the summary →",
 
+  "Fil d'actualité IA en direct": "Live AI news feed",
+  "Chargement du fil…": "Loading feed…",
+  "Voir plus d'articles": "Show more articles",
+  "Mis à jour automatiquement toutes les 3 heures à partir des flux RSS d'IT-Connect, Le Monde Informatique, LeMagIT, Korben et Siècle Digital. Les résumés sont ceux des éditeurs ; cliquez sur un titre pour lire l'article complet sur son site.": "Updated automatically every 3 hours from the RSS feeds of IT-Connect, Le Monde Informatique, LeMagIT, Korben and Siècle Digital (French tech news sites). Summaries come from the publishers; click a title to read the full article on its website.",
+
   // ----- Certifications -----
   "05 · Certifications": "05 · Certifications",
   "[Obtenue / En préparation]": "[Obtained / In progress]",

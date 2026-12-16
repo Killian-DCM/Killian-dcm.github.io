@@ -684,3 +684,67 @@ function deleteCookie(name) {
   const saved = getCookie("lang");
   apply(saved === "en" ? "en" : "fr", false);
 })();
+
+
+// ===================== Veille IA en direct =====================
+(function () {
+  const list = document.getElementById("vl-list");
+  if (!list) return;
+  const status = document.getElementById("vl-status");
+  const more = document.getElementById("vl-more");
+  let data = null, showAll = false;
+  const en = () => document.documentElement.lang === "en";
+
+  function ago(iso) {
+    if (!iso) return "";
+    const m = Math.round((Date.now() - new Date(iso)) / 60000);
+    if (m < 60) return en() ? `${Math.max(m, 1)} min ago` : `il y a ${Math.max(m, 1)} min`;
+    const h = Math.round(m / 60);
+    if (h < 24) return en() ? `${h} h ago` : `il y a ${h} h`;
+    const d = Math.round(h / 24);
+    return en() ? `${d} day${d > 1 ? "s" : ""} ago` : `il y a ${d} jour${d > 1 ? "s" : ""}`;
+  }
+  const fmt = (iso) => iso ? new Date(iso).toLocaleDateString(en() ? "en-GB" : "fr-FR", { day: "2-digit", month: "short" }) : "";
+
+  function render() {
+    if (!data || !data.items || !data.items.length) {
+      status.classList.add("off");
+      status.textContent = en() ? "The feed fills up on the robot's next run (every 3 hours)." : "Le fil se remplit au prochain passage du robot (toutes les 3 heures).";
+      more.hidden = true; list.innerHTML = ""; return;
+    }
+    status.classList.remove("off");
+    status.textContent = (en() ? "Live · last update " : "En direct · dernière mise à jour ") + ago(data.updated);
+    const items = showAll ? data.items : data.items.slice(0, 6);
+    list.innerHTML = "";
+    items.forEach((it) => {
+      const li = document.createElement("li");
+      const meta = document.createElement("span");
+      meta.className = "vl-meta";
+      const src = document.createElement("b"); src.textContent = it.source;
+      meta.append(fmt(it.date) + " · ", src);
+      if (it.date && Date.now() - new Date(it.date) < 864e5) {
+        const n = document.createElement("span"); n.className = "new"; n.textContent = en() ? "NEW" : "NOUVEAU"; meta.append(n);
+      }
+      const a = document.createElement("a");
+      a.href = it.link; a.target = "_blank"; a.rel = "noopener"; a.textContent = it.title;
+      li.append(meta, a);
+      if (it.excerpt) { const p = document.createElement("p"); p.textContent = it.excerpt; li.append(p); }
+      list.append(li);
+    });
+    more.hidden = data.items.length <= 6;
+    more.textContent = showAll ? (en() ? "Show less" : "Voir moins") : (en() ? "Show more articles" : "Voir plus d'articles");
+  }
+
+  async function load() {
+    try {
+      const r = await fetch("data/veille.json?t=" + Date.now(), { cache: "no-store" });
+      data = await r.json();
+    } catch (e) { data = data || null; }
+    render();
+  }
+  more.addEventListener("click", () => { showAll = !showAll; render(); });
+  new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  load();
+  setInterval(load, 15 * 60 * 1000);   // recharge le fil toutes les 15 min si la page reste ouverte
+  setInterval(render, 60 * 1000);      // met à jour « il y a X min »
+})();
