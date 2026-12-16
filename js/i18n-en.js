@@ -49,7 +49,7 @@ window.I18N_EN = {
   "Décembre 2025 — Mai 2027": "December 2025 — May 2027",
   "Alternant support — ONE Group Solutions": "IT support apprentice — ONE Group Solutions",
   "Secteur : gestion de fonds. Missions principales : support aux utilisateurs et onboarding des nouveaux utilisateurs.": "Sector: asset management. Main duties: user support and onboarding of new users.",
-  "Baccalauréat": "French baccalaureate (high school diploma)",
+  "Baccalauréat technologique": "French technological baccalaureate (high school diploma)",
   "Lycée La Briquerie, Thionville": "Lycée La Briquerie (high school), Thionville",
 
   // ----- Compétences -----
