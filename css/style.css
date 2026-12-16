@@ -1684,3 +1684,14 @@ html.xmas .reticle { filter: drop-shadow(0 0 3px rgba(255, 64, 87, .9)) drop-sha
 }
 .theme-toggle { margin-left: .5rem; }
 @media (max-width: 800px) { .lang-toggle b { display: none; } .lang-toggle { margin-left: auto; } }
+
+
+/* ----- Boutons du contact : LinkedIn et CV (à jour) ----- */
+.btn-ico { width: 17px; height: 17px; vertical-align: -3px; margin-right: .45rem; }
+.btn.btn-linkedin, html:not(.xmas) .btn.btn-linkedin {
+  background: linear-gradient(100deg, #0a66c2, #3d8fe0); border-color: transparent; color: #fff;
+}
+.btn.btn-linkedin:hover { box-shadow: 0 0 6px rgba(10, 102, 194, .6), 0 0 18px rgba(10, 102, 194, .3); }
+.btn.btn-cv, html:not(.xmas) .btn.btn-cv {
+  background: linear-gradient(100deg, var(--violet), var(--neon)); border-color: transparent; color: #fff;
+}
