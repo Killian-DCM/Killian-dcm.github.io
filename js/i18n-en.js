@@ -36,6 +36,7 @@ window.I18N_EN = {
   "01 · Parcours": "01 · Background",
   "Formation & alternance": "Education & work-study",
   "En cours": "Ongoing",
+  "✓ Obtenu": "✓ Obtained",
   "BTS SIO option SISR — en alternance": "BTS SIO, network & systems option — work-study",
   "MEWO, [VILLE]": "MEWO, [CITY]",
   "[DATE DÉBUT] — [DATE FIN]": "[START DATE] — [END DATE]",

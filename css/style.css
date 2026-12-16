@@ -1697,3 +1697,8 @@ html.xmas .btn.btn-linkedin { background: linear-gradient(100deg, var(--violet),
 .btn.btn-cv, html:not(.xmas) .btn.btn-cv {
   background: linear-gradient(100deg, var(--violet), var(--neon)); border-color: transparent; color: #fff;
 }
+
+/* Badge « Obtenu » */
+.badge.done { color: #f5b942; border: 1px solid rgba(245, 185, 66, .5); }
+html[data-theme="light"] .badge.done { color: #a66a00; border-color: rgba(166, 106, 0, .45); }
+html.xmas .badge.done { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 50%, transparent); }
