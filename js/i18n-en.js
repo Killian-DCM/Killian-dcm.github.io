@@ -46,6 +46,7 @@ window.I18N_EN = {
   "[ÉTABLISSEMENT], [VILLE]": "[SCHOOL], [CITY]",
 
   "MEWO, Metz": "MEWO, Metz (France)",
+  "Décembre 2025 — Mai 2027": "December 2025 — May 2027",
   "Alternant support — ONE Group Solutions": "IT support apprentice — ONE Group Solutions",
   "Secteur : gestion de fonds. Missions principales : support aux utilisateurs et onboarding des nouveaux utilisateurs.": "Sector: asset management. Main duties: user support and onboarding of new users.",
   "Baccalauréat": "French baccalaureate (high school diploma)",
