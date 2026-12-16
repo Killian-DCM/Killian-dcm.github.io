@@ -45,6 +45,12 @@ window.I18N_EN = {
   "[Baccalauréat / diplôme précédent]": "[High school diploma / previous degree]",
   "[ÉTABLISSEMENT], [VILLE]": "[SCHOOL], [CITY]",
 
+  "MEWO, Metz": "MEWO, Metz (France)",
+  "Alternant support — ONE Group Solutions": "IT support apprentice — ONE Group Solutions",
+  "Secteur : gestion de fonds. Missions principales : support aux utilisateurs et onboarding des nouveaux utilisateurs.": "Sector: asset management. Main duties: user support and onboarding of new users.",
+  "Baccalauréat": "French baccalaureate (high school diploma)",
+  "Lycée La Briquerie, Thionville": "Lycée La Briquerie (high school), Thionville",
+
   // ----- Compétences -----
   "02 · Compétences": "02 · Skills",
   "Ce que je sais faire": "What I can do",
