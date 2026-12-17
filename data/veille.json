@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:38:04+00:00",
+ "updated": "2026-12-17T01:28:24+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+   "source": "LeMagIT",
+   "date": "2026-12-16T19:20:00+00:00",
+   "excerpt": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d'inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d'AMD. Destinée aux hébergeurs…"
+  },
   {
    "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
    "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -168,13 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-16T07:11:00+00:00",
    "excerpt": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans…"
-  },
-  {
-   "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
-   "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
-   "source": "IT-Connect",
-   "date": "2026-12-16T06:29:00+00:00",
-   "excerpt": "Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés. Le post Lyria…"
   }
  ]
 }
