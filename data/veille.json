@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:09:59+00:00",
+ "updated": "2026-12-17T13:26:21+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,55 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T13:15:00+00:00",
+   "excerpt": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement…"
+  },
+  {
+   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T12:08:37+00:00",
+   "excerpt": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta…"
+  },
+  {
+   "title": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
+   "link": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T11:18:39+00:00",
+   "excerpt": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code…"
+  },
+  {
+   "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T10:55:11+00:00",
+   "excerpt": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à…"
+  },
+  {
+   "title": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T10:49:26+00:00",
+   "excerpt": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de…"
+  },
+  {
+   "title": "SpaceX préparerait sa propre puce IA avec Broadcom",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T10:08:02+00:00",
+   "excerpt": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté…"
+  },
+  {
+   "title": "Ce que l’IA vocale doit entendre en français",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T10:00:00+00:00",
+   "excerpt": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que…"
+  },
   {
    "title": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
@@ -86,13 +135,6 @@
    "excerpt": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra…"
   },
   {
-   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
-   "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
-   "source": "LeMagIT",
-   "date": "2026-12-16T19:20:00+00:00",
-   "excerpt": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d'inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d'AMD. Destinée aux hébergeurs…"
-  },
-  {
    "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
    "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
@@ -133,48 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-16T15:02:56+00:00",
    "excerpt": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
-  },
-  {
-   "title": "Voici les 15 métiers les plus menacés par les bouleversements liés à l’IA selon le Forum économique mondial",
-   "link": "https://siecledigital.fr/2026/12/16/voici-les-15-metiers-les-plus-menaces-par-les-bouleversements-lies-a-lia-selon-le-forum-economique-mondial/",
-   "source": "Siècle Digital",
-   "date": "2026-12-16T15:00:11+00:00",
-   "excerpt": "Une récente étude du Forum économique mondial identifie les 15 métiers les plus menacés par les bouleversements liés au développement de l’IA d’ici 2032. Le…"
-  },
-  {
-   "title": "Google ouvre gratuitement l'automatisation de Mac par Gemini",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-ouvre-gratuitement-l-automatisation-de-mac-par-gemini",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T14:47:56+00:00",
-   "excerpt": "Google étend aux utilisateurs gratuits de Gemini sur Mac sa fonction Computer Use, capable d'effectuer des opérations directement dans les applications de bureau…"
-  },
-  {
-   "title": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T14:34:30+00:00",
-   "excerpt": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction…"
-  },
-  {
-   "title": "Gemini franchit un nouveau cap et devient un véritable assistant personnel capable d’agir en toute autonomie",
-   "link": "https://siecledigital.fr/2026/12/16/gemini-franchit-un-nouveau-cap-et-devient-un-veritable-assistant-personnel-capable-dagir-en-toute-autonomie/",
-   "source": "Siècle Digital",
-   "date": "2026-12-16T14:29:15+00:00",
-   "excerpt": "Google vient de lancer le déploiement de son agent Gemini qui réalise des tâches en arrière-plan. C’est assez intéressant puisque vous pouvez continuer à utiliser votre…"
-  },
-  {
-   "title": "Salesforce capitalise sur ses acquisitions pour refondre Marketing Cloud",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-capitalise-sur-ses-acquisitions-pour-refondre-marketing-cloud",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T13:34:04+00:00",
-   "excerpt": "Salesforce dévoile une nouvelle génération de Marketing Cloud associant les technologies de Palmata, Listen Labs, Qualified et Cimulate à des agents IA. L'éditeur de CRM…"
-  },
-  {
-   "title": "Data Marketplace: Huwise organise la cohabitation des humains et des agents IA",
-   "link": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
-   "source": "LeMagIT",
-   "date": "2026-12-16T13:29:00+00:00",
-   "excerpt": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de…"
   }
  ]
 }
