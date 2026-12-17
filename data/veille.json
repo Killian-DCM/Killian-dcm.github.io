@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:00:02+00:00",
+ "updated": "2026-12-17T19:12:57+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -65,6 +65,13 @@
    "excerpt": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement…"
   },
   {
+   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
+   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
+   "source": "LeMagIT",
+   "date": "2026-12-17T12:39:00+00:00",
+   "excerpt": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test…"
+  },
+  {
    "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
    "source": "Le Monde Informatique",
@@ -72,11 +79,25 @@
    "excerpt": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta…"
   },
   {
+   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
+   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
+   "source": "LeMagIT",
+   "date": "2026-12-17T11:40:00+00:00",
+   "excerpt": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection…"
+  },
+  {
    "title": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
    "link": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
    "source": "Korben",
    "date": "2026-12-17T11:18:39+00:00",
    "excerpt": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code…"
+  },
+  {
+   "title": "Databricks lève 4 milliards de dollars et libère son ontologie",
+   "link": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
+   "source": "LeMagIT",
+   "date": "2026-12-17T11:09:00+00:00",
+   "excerpt": "Le 16 décembre, l’éditeur californien a dévoilé une énième collecte de fonds et repousse à nouveau son introduction en bourse. La somme récoltée doit financer la…"
   },
   {
    "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
@@ -154,27 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-17T08:06:47+00:00",
    "excerpt": "Avec l'arrivée de Muse sur Windows, l'ouverture gratuite des fonctions d'automatisation de Gemini sur Mac et le lancement de Skydive par OpenAI, la concurrence…"
-  },
-  {
-   "title": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T07:45:00+00:00",
-   "excerpt": "Microsoft poursuit la diversification des modèles d'IA intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à…"
-  },
-  {
-   "title": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T07:30:00+00:00",
-   "excerpt": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et…"
-  },
-  {
-   "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T07:00:00+00:00",
-   "excerpt": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les…"
   }
  ]
 }
