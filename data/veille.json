@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:28:24+00:00",
+ "updated": "2026-12-17T07:29:11+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T07:00:00+00:00",
+   "excerpt": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les…"
+  },
+  {
+   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "source": "IT-Connect",
+   "date": "2026-12-17T05:58:15+00:00",
+   "excerpt": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra…"
+  },
   {
    "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
    "link": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
@@ -161,20 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-16T07:45:00+00:00",
    "excerpt": "Porté par une croissance de 146 % de ses revenus dans les infrastructures cloud, Oracle accélère ses investissements dans les datacenters dédiés à l'intelligence…"
-  },
-  {
-   "title": "STMicroelectronics s'appuie sur les lasers d'Almae pour les datacenters IA",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-s-appuie-sur-les-lasers-d-almae-pour-les-datacenters-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T07:15:29+00:00",
-   "excerpt": "STMicroelectronics renforce ses activités dans la photonique avec les technologies laser et les capacités industrielles de la société française Almae Technologies. Le…"
-  },
-  {
-   "title": "IA : la communauté fait ses adieux à TensorFlow",
-   "link": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
-   "source": "LeMagIT",
-   "date": "2026-12-16T07:11:00+00:00",
-   "excerpt": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans…"
   }
  ]
 }
