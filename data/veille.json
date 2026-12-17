@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:26:21+00:00",
+ "updated": "2026-12-17T16:00:02+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,55 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T15:43:58+00:00",
+   "excerpt": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la…"
+  },
+  {
+   "title": "LinkedIn lance deux nouveaux abonnements Premium pour renforcer la visibilité des entreprises et de leurs dirigeants",
+   "link": "https://siecledigital.fr/2026/12/17/linkedin-lance-deux-nouveaux-abonnements-premium-pour-renforcer-la-visibilite-des-entreprises-et-de-leurs-dirigeants/",
+   "source": "Siècle Digital",
+   "date": "2026-12-17T14:57:46+00:00",
+   "excerpt": "LinkedIn propose deux nouveaux abonnements Premium pour les pages d’entreprise afin de mieux mettre en avant leurs dirigeants et d’accroître leur visibilité sur le…"
+  },
+  {
+   "title": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
+   "link": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
+   "source": "Siècle Digital",
+   "date": "2026-12-17T14:49:55+00:00",
+   "excerpt": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée…"
+  },
+  {
+   "title": "Adobe fait marche arrière et offre aux utilisateurs de Photoshop la possibilité de se passer de l’IA générative",
+   "link": "https://siecledigital.fr/2026/12/17/adobe-fait-marche-arriere-et-offre-aux-utilisateurs-de-photoshop-la-possibilite-de-se-passer-de-lia-generative/",
+   "source": "Siècle Digital",
+   "date": "2026-12-17T14:38:35+00:00",
+   "excerpt": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé…"
+  },
+  {
+   "title": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T14:29:58+00:00",
+   "excerpt": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le…"
+  },
+  {
+   "title": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
+   "link": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-17T14:12:07+00:00",
+   "excerpt": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du…"
+  },
+  {
+   "title": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T13:51:55+00:00",
+   "excerpt": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de…"
+  },
   {
    "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
@@ -126,55 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-17T07:00:00+00:00",
    "excerpt": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les…"
-  },
-  {
-   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-   "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-   "source": "IT-Connect",
-   "date": "2026-12-17T05:58:15+00:00",
-   "excerpt": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra…"
-  },
-  {
-   "title": "llama.cpp - Deux options pour faire tenir plus de contexte",
-   "link": "https://korben.info/llama-cpp-contexte-double-gpu.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T16:27:52+00:00",
-   "excerpt": "Deux options suffisent pour compresser le cache de llama.cpp et faire tenir presque deux fois plus de contexte dans la même mémoire, sur la carte graphique de XDA comme…"
-  },
-  {
-   "title": "Adobe lance un agent IA pour adapter le commerce en ligne aux assistants d'achat",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/adobe-lance-un-agent-ia-pour-adapter-le-commerce-en-ligne-aux-assistants-d-achat",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T15:51:49+00:00",
-   "excerpt": "Adobe a dévoilé le 16 décembre 2026 Commerce Business Agent, un nouvel outil intégré à sa suite CX Enterprise. Il doit permettre aux marques d'identifier les agents…"
-  },
-  {
-   "title": "Meta déploie son agent IA Muse sur Windows pour prendre en charge les tâches du quotidien",
-   "link": "https://siecledigital.fr/2026/12/16/meta-deploie-son-agent-ia-muse-sur-windows-pour-prendre-en-charge-les-taches-du-quotidien/",
-   "source": "Siècle Digital",
-   "date": "2026-12-16T15:19:27+00:00",
-   "excerpt": "La nouvelle mode tourne autour des agents IA utilisés par le grand public ou les entreprises. Google a fait évoluer Gemini et OpenAI a présenté les Dots. Il n’est pas…"
-  },
-  {
-   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
-   "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
-   "source": "IT-Connect",
-   "date": "2026-12-16T15:17:26+00:00",
-   "excerpt": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront. Le post Sysmon …"
-  },
-  {
-   "title": "OpenAI veut que Washington puisse suspendre le développement des modèles d’IA jugés trop dangereux",
-   "link": "https://siecledigital.fr/2026/12/16/openai-veut-que-washington-puisse-suspendre-le-developpement-des-modeles-dia-juges-trop-dangereux/",
-   "source": "Siècle Digital",
-   "date": "2026-12-16T15:16:41+00:00",
-   "excerpt": "Les entreprises d’IA multiplient les sorties, que ce soit au niveau des modèles ou des solutions pour gagner du temps en leur confiant des tâches laborieuses. Toutefois…"
-  },
-  {
-   "title": "IA en entreprise : 95 % des organisations l'adoptent, mais seules 10 % sont suffisamment protégées",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-en-entreprise-95-des-organisations-l-adoptent-mais-seules-10-sont-suffisamment-protegees",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T15:02:56+00:00",
-   "excerpt": "Selon une étude d'Accenture, seules 10 % des organisations disposent de l'ensemble des mesures nécessaires pour sécuriser leurs usages de l'IA."
   }
  ]
 }
