@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:29:11+00:00",
+ "updated": "2026-12-17T10:09:59+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,69 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T09:58:05+00:00",
+   "excerpt": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications…"
+  },
+  {
+   "title": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T09:45:00+00:00",
+   "excerpt": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo…"
+  },
+  {
+   "title": "Apple réduit la voilure sur son casque Vision Pro",
+   "link": "https://www.lemondeinformatique.fr/it-direction/apple-reduit-la-voilure-sur-son-casque-vision-pro",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T09:15:00+00:00",
+   "excerpt": "Moins de trois ans après sa commercialisation, le Vision Pro se fait rare dans les boutiques américaines d'Apple. Face à une demande limitée, le constructeur aurait…"
+  },
+  {
+   "title": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T09:10:38+00:00",
+   "excerpt": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à…"
+  },
+  {
+   "title": "Google Cloud balise le passage en production des agents IA multimodaux",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T09:00:00+00:00",
+   "excerpt": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci…"
+  },
+  {
+   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "source": "IT-Connect",
+   "date": "2026-12-17T08:15:00+00:00",
+   "excerpt": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector…"
+  },
+  {
+   "title": "Les géants de l'IA se disputent le contrôle agentique du PC",
+   "link": "https://www.lemondeinformatique.fr/applications-developpement/les-geants-de-l-ia-se-disputent-le-controle-agentique-du-pc",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T08:06:47+00:00",
+   "excerpt": "Avec l'arrivée de Muse sur Windows, l'ouverture gratuite des fonctions d'automatisation de Gemini sur Mac et le lancement de Skydive par OpenAI, la concurrence…"
+  },
+  {
+   "title": "Microsoft Copilot s'ouvre à Mistral Large 4 et étend l'accès à Grok",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/microsoft-copilot-s-ouvre-a-mistral-large-4-et-etend-l-acces-a-grok",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T07:45:00+00:00",
+   "excerpt": "Microsoft poursuit la diversification des modèles d'IA intégrés à sa suite de productivité. Mistral Large 4 rejoint Copilot Cowork, tandis que Grok devient accessible à…"
+  },
+  {
+   "title": "Avec Gemini Titanium, Google muscle son arsenal de cyberdéfense",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-gemini-titanium-google-muscle-son-arsenal-de-cyberdefense",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-17T07:30:00+00:00",
+   "excerpt": "Google DeepMind dévoile un modèle d'IA spécialement conçu pour la cybersécurité. Capable de découvrir des vulnérabilités inédites, de générer des correctifs et…"
+  },
   {
    "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
@@ -112,69 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-16T13:29:00+00:00",
    "excerpt": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de…"
-  },
-  {
-   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-   "link": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
-   "source": "LeMagIT",
-   "date": "2026-12-16T12:28:00+00:00",
-   "excerpt": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences."
-  },
-  {
-   "title": "Agents IA, comment les déployer sans casser son entreprise",
-   "link": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
-   "source": "LeMagIT",
-   "date": "2026-12-16T12:27:00+00:00",
-   "excerpt": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises…"
-  },
-  {
-   "title": "STMicroelectronics renforce ses liens avec AWS autour des composants optiques pour l'IA",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/stmicroelectronics-renforce-ses-liens-avec-aws-autour-des-composants-optiques-pour-l-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T11:40:59+00:00",
-   "excerpt": "Le fabricant franco-italien de semi-conducteurs étend son partenariat avec Amazon Web Services (AWS) avec un nouvel accord pluriannuel de plusieurs milliards de dollars…"
-  },
-  {
-   "title": "Mistral AI emprunte 229 M€ pour renforcer ses infrastructures de calcul en France",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-renforcer-ses-infrastructures-de-calcul-en-france",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T11:30:32+00:00",
-   "excerpt": "Mistral AI obtient un financement bancaire de 229 M€ pour développer ses capacités de calcul aux Ulis, en Essonne. L’État apporte une garantie de 114,5 M€ via Bpifrance…"
-  },
-  {
-   "title": "OpenAI appelle les États-Unis à créer une agence fédérale dédiée à la supervision du développement des modèles IA les plus puissants.",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-appelle-les-etats-unis-a-creer-une-agence-federale-dediee-a-la-supervision-du-developpement-des-modeles-d-intelligence-artificielle-les-plus-puissants",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T10:48:59+00:00",
-   "excerpt": "Cet organisme pourrait imposer des audits de sécurité et suspendre les travaux des entreprises qui ne respecteraient pas les exigences fixées. Une proposition qui…"
-  },
-  {
-   "title": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
-   "link": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-16T10:04:57+00:00",
-   "excerpt": "J'ai branché le TP-Link Archer 8 Ultra (BN800), l'un des premiers routeurs Wi-Fi 8, vendu 700 €, derrière une fibre 8 Gbit/s. Débits 10G, latence en 6 GHz, sécurité…"
-  },
-  {
-   "title": "Google fait évoluer la création musicale par IA avec son modèle Lyria 4",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-fait-evoluer-la-creation-musicale-par-ia-avec-son-modele-lyria-4",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T09:51:07+00:00",
-   "excerpt": "Google fait évoluer son modèle de génération musicale avec Lyria 4, une IA capable de construire une composition complète à partir d'une courte séquence audio. Au-delà…"
-  },
-  {
-   "title": "Zoom veut accélérer en Europe au-delà de la visioconférence",
-   "link": "https://www.lemondeinformatique.fr/it-direction/zoom-veut-accelerer-en-europe-au-dela-de-la-visioconference",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T08:00:00+00:00",
-   "excerpt": "L'éditeur américain entend renforcer sa présence sur le marché européen en élargissant son offre à la téléphonie, aux centres de contacts et à l'IA. Alex Shumway-Jones…"
-  },
-  {
-   "title": "Oracle engloutit 30,8 Md$ dans ses infrastructures IA en un trimestre",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/oracle-engloutit-30-8-md-dans-ses-infrastructures-ia-en-un-trimestre",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-16T07:45:00+00:00",
-   "excerpt": "Porté par une croissance de 146 % de ses revenus dans les infrastructures cloud, Oracle accélère ses investissements dans les datacenters dédiés à l'intelligence…"
   }
  ]
 }
