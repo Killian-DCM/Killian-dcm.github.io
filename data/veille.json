@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:58:01+00:00",
+ "updated": "2026-12-18T19:15:17+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T17:38:02+00:00",
+   "excerpt": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le…"
+  },
+  {
+   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T15:54:19+00:00",
+   "excerpt": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients…"
+  },
   {
    "title": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
    "link": "https://siecledigital.fr/2026/12/18/ia-en-entreprise-pourquoi-le-choix-des-usages-compte-davantage-que-celui-des-technologies/",
@@ -56,6 +70,20 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-18T12:03:45+00:00",
    "excerpt": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au…"
+  },
+  {
+   "title": "IAM : 6 tendances à surveiller en 2027",
+   "link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+   "source": "LeMagIT",
+   "date": "2026-12-18T11:59:00+00:00",
+   "excerpt": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des…"
+  },
+  {
+   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
+   "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
+   "source": "LeMagIT",
+   "date": "2026-12-18T10:55:00+00:00",
+   "excerpt": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de…"
   },
   {
    "title": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
@@ -147,34 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-17T13:51:55+00:00",
    "excerpt": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de…"
-  },
-  {
-   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T13:15:00+00:00",
-   "excerpt": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement…"
-  },
-  {
-   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
-   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
-   "source": "LeMagIT",
-   "date": "2026-12-17T12:39:00+00:00",
-   "excerpt": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test…"
-  },
-  {
-   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T12:08:37+00:00",
-   "excerpt": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta…"
-  },
-  {
-   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-   "source": "LeMagIT",
-   "date": "2026-12-17T11:40:00+00:00",
-   "excerpt": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection…"
   }
  ]
 }
