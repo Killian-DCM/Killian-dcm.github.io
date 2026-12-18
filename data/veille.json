@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:15:17+00:00",
+ "updated": "2026-12-18T21:56:28+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -35,6 +35,13 @@
    "source": "Korben",
    "date": "2026-12-18T15:04:25+00:00",
    "excerpt": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à…"
+  },
+  {
+   "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+   "link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+   "source": "LeMagIT",
+   "date": "2026-12-18T14:55:00+00:00",
+   "excerpt": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère…"
   },
   {
    "title": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
@@ -168,13 +175,6 @@
    "source": "Korben",
    "date": "2026-12-17T14:12:07+00:00",
    "excerpt": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du…"
-  },
-  {
-   "title": "Anthropic s'associe à Arm pour permettre aux agents IA de piloter des équipements physiques",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-s-associe-a-arm-pour-permettre-aux-agents-ia-de-piloter-des-equipements-physiques",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T13:51:55+00:00",
-   "excerpt": "Anthropic renforce son Model Hardware Standard (MHS) avec le concours d'Arm et du centre de recherche HHMI Janelia. Cette spécification doit permettre aux agents IA de…"
   }
  ]
 }
