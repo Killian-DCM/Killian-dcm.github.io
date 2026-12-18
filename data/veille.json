@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:08:41+00:00",
+ "updated": "2026-12-18T13:21:59+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,27 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T13:00:00+00:00",
+   "excerpt": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès…"
+  },
+  {
+   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T12:03:45+00:00",
+   "excerpt": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au…"
+  },
+  {
+   "title": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
+   "link": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T10:17:45+00:00",
+   "excerpt": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des…"
+  },
   {
    "title": "Anthropic étend les capacités vocales de Claude",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
@@ -154,27 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-17T10:08:02+00:00",
    "excerpt": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté…"
-  },
-  {
-   "title": "Ce que l’IA vocale doit entendre en français",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/ce-que-l-ia-vocale-doit-entendre-en-francais",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T10:00:00+00:00",
-   "excerpt": "Le français arrive en tête pour le débit d’information dans une étude portant sur 17 langues. Qu’en conclure pour l’IA vocale ? En entreprise, tout dépend de ce que…"
-  },
-  {
-   "title": "Oracle élargit ses Cloud Universal Credits pour regrouper les achats de cloud et d’IA",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/oracle-elargit-ses-cloud-universal-credits-pour-regrouper-les-achats-de-cloud-et-d-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T09:58:05+00:00",
-   "excerpt": "Oracle dévoile Cloud Universal Credits, un nouveau dispositif contractuel destiné à simplifier l’accès à ses services cloud, à ses bases de données et à ses applications…"
-  },
-  {
-   "title": "Muse Video 2 / Muse Image 2 : Meta étend ses capacités de génération et de retouche multimédia",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-muse-video-2-et-muse-image-2-meta-etend-ses-capacites-de-generation-et-de-retouche-multimedia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T09:45:00+00:00",
-   "excerpt": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo…"
   }
  ]
 }
