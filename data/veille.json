@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:21:59+00:00",
+ "updated": "2026-12-18T15:58:01+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,41 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
+   "link": "https://siecledigital.fr/2026/12/18/ia-en-entreprise-pourquoi-le-choix-des-usages-compte-davantage-que-celui-des-technologies/",
+   "source": "Siècle Digital",
+   "date": "2026-12-18T15:44:23+00:00",
+   "excerpt": "L’intelligence artificielle est un sujet brûlant et très nombreuses sont les entreprises qui se questionnent sur les technologies et les comportements à adopter. Quel…"
+  },
+  {
+   "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
+   "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T15:04:25+00:00",
+   "excerpt": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à…"
+  },
+  {
+   "title": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T14:37:28+00:00",
+   "excerpt": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers…"
+  },
+  {
+   "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
+   "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-18T14:24:19+00:00",
+   "excerpt": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel."
+  },
+  {
+   "title": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T13:33:24+00:00",
+   "excerpt": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de…"
+  },
   {
    "title": "Meta prépare Muse for Enterprise pour conquérir les grands comptes",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-prepare-muse-for-enterprise-pour-conquerir-les-grands-comptes",
@@ -140,41 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-17T11:40:00+00:00",
    "excerpt": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection…"
-  },
-  {
-   "title": "GPT-6.3 Astra devine votre code de téléphone sans voir l'écran",
-   "link": "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T11:18:39+00:00",
-   "excerpt": "GPT-6.3 Astra d'OpenAI aurait deviné le code à quatre chiffres d'un téléphone dans quatre vidéos sur cinq, sans voir l'écran, selon le labo Intelligence. Le bon code…"
-  },
-  {
-   "title": "Databricks lève 4 milliards de dollars et libère son ontologie",
-   "link": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
-   "source": "LeMagIT",
-   "date": "2026-12-17T11:09:00+00:00",
-   "excerpt": "Le 16 décembre, l’éditeur californien a dévoilé une énième collecte de fonds et repousse à nouveau son introduction en bourse. La somme récoltée doit financer la…"
-  },
-  {
-   "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T10:55:11+00:00",
-   "excerpt": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à…"
-  },
-  {
-   "title": "Replit rachète Cline pour renforcer son offre de développement logiciel avec l'IA",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/replit-rachete-cline-pour-renforcer-son-offre-de-developpement-logiciel-avec-l-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T10:49:26+00:00",
-   "excerpt": "Replit a annoncé le rachat de Cline, éditeur d'un agent de programmation open source utilisé par les développeurs. L'opération doit renforcer ses capacités de…"
-  },
-  {
-   "title": "SpaceX préparerait sa propre puce IA avec Broadcom",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/spacex-preparerait-sa-propre-puce-ia-avec-broadcom",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T10:08:02+00:00",
-   "excerpt": "Selon Reuters, une fabrication pourrait être envisagée à partir de 2028, avec TSMC comme fondeur. Mais le projet reste incertain et Elon Musk a publiquement contesté…"
   }
  ]
 }
