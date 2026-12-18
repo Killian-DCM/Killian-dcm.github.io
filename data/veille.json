@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:12:57+00:00",
+ "updated": "2026-12-18T10:08:41+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,41 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Anthropic étend les capacités vocales de Claude",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T09:13:52+00:00",
+   "excerpt": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent…"
+  },
+  {
+   "title": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T08:45:00+00:00",
+   "excerpt": "Huawei ambitionne de doubler ses livraisons de processeurs d'intelligence artificielle en 2027 pour gagner du terrain face à Nvidia en Chine. La pénurie de mémoire HBM…"
+  },
+  {
+   "title": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T08:30:00+00:00",
+   "excerpt": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence…"
+  },
+  {
+   "title": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-18T08:12:09+00:00",
+   "excerpt": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids…"
+  },
+  {
+   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+   "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+   "source": "LeMagIT",
+   "date": "2026-12-18T04:25:00+00:00",
+   "excerpt": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences."
+  },
   {
    "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
@@ -140,41 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-17T09:45:00+00:00",
    "excerpt": "Meta lance deux modèles d'IA dédiés à la génération et à la retouche d'images et de vidéos. Accessibles par API, ils permettent notamment de produire des séquences vidéo…"
-  },
-  {
-   "title": "Apple réduit la voilure sur son casque Vision Pro",
-   "link": "https://www.lemondeinformatique.fr/it-direction/apple-reduit-la-voilure-sur-son-casque-vision-pro",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T09:15:00+00:00",
-   "excerpt": "Moins de trois ans après sa commercialisation, le Vision Pro se fait rare dans les boutiques américaines d'Apple. Face à une demande limitée, le constructeur aurait…"
-  },
-  {
-   "title": "Databricks lève 4 Md$ et atteint une valorisation de 236 Md$",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/databricks-leve-4-md-et-atteint-une-valorisation-de-236-md",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T09:10:38+00:00",
-   "excerpt": "L'éditeur entend notamment accélérer le développement de Genie, son agent autonome pour les entreprises, et d'Unity Ontology, une couche contextuelle ouverte destinée à…"
-  },
-  {
-   "title": "Google Cloud balise le passage en production des agents IA multimodaux",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-cloud-balise-le-passage-en-production-des-agents-ia-multimodaux",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T09:00:00+00:00",
-   "excerpt": "Google Cloud a publié une architecture de référence pour industrialiser le déploiement d'agents vocaux et vidéo en temps réel. Fondée sur Gemini 3.8 Live, celle-ci…"
-  },
-  {
-   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-   "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-   "source": "IT-Connect",
-   "date": "2026-12-17T08:15:00+00:00",
-   "excerpt": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector…"
-  },
-  {
-   "title": "Les géants de l'IA se disputent le contrôle agentique du PC",
-   "link": "https://www.lemondeinformatique.fr/applications-developpement/les-geants-de-l-ia-se-disputent-le-controle-agentique-du-pc",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T08:06:47+00:00",
-   "excerpt": "Avec l'arrivée de Muse sur Windows, l'ouverture gratuite des fonctions d'automatisation de Gemini sur Mac et le lancement de Skydive par OpenAI, la concurrence…"
   }
  ]
 }
