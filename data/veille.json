@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:56:28+00:00",
+ "updated": "2026-12-20T19:10:46+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-20T18:12:57+00:00",
+   "excerpt": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le…"
+  },
+  {
+   "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+   "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-20T16:32:40+00:00",
+   "excerpt": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie."
+  },
   {
    "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
@@ -161,20 +175,6 @@
    "source": "Siècle Digital",
    "date": "2026-12-17T14:38:35+00:00",
    "excerpt": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé…"
-  },
-  {
-   "title": "Perplexity dévoile Hydra 1 Flash, un modèle ouvert conçu pour la recherche web multi-agents",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/perplexity-devoile-hydra-1-flash-un-modele-ouvert-concu-pour-la-recherche-web-multi-agents",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T14:29:58+00:00",
-   "excerpt": "Perplexity présente Hydra 1 Flash, un modèle à poids ouverts de 321 milliards de paramètres destiné aux tâches de recherche sur le web. L'éditeur veut faciliter le…"
-  },
-  {
-   "title": "openpilot 1.0 - L'IA de comma passe la vitesse supérieure",
-   "link": "https://korben.info/openpilot-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-17T14:12:07+00:00",
-   "excerpt": "Sur les voitures où openpilot tient l'accélérateur et le frein, la 1.0 confie par défaut la vitesse au modèle. Au tag v1.0, cela ne concerne que 66 lignes sur 335 du…"
   }
  ]
 }
