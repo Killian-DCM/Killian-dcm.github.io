@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:21:20+00:00",
+ "updated": "2026-12-21T13:30:22+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T12:59:07+00:00",
+   "excerpt": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le…"
+  },
   {
    "title": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
    "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-18T08:30:00+00:00",
    "excerpt": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence…"
-  },
-  {
-   "title": "Mistral 5 Nano et Flash : Mistral AI s'attaque aux coûts d'inférence avec Nvidia",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T08:12:09+00:00",
-   "excerpt": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids…"
   }
  ]
 }
