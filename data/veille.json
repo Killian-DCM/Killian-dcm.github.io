@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:30:22+00:00",
+ "updated": "2026-12-21T16:10:25+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -9,11 +9,53 @@
  ],
  "items": [
   {
+   "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T16:00:57+00:00",
+   "excerpt": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft…"
+  },
+  {
+   "title": "Avec GPT-Ada, OpenAI réserve ses modèles d'IA de pointe à des partenaires sélectionnés",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-gpt-ada-openai-reserve-ses-modeles-d-ia-de-pointe-a-des-partenaires-selectionnes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T15:37:27+00:00",
+   "excerpt": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle…"
+  },
+  {
+   "title": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T14:52:05+00:00",
+   "excerpt": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans…"
+  },
+  {
+   "title": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
+   "link": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
+   "source": "Siècle Digital",
+   "date": "2026-12-21T14:51:39+00:00",
+   "excerpt": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2. Des nouveautés qui permettent au groupe de repousser les…"
+  },
+  {
+   "title": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement",
+   "link": "https://siecledigital.fr/2026/12/21/bill-gates-alerte-sur-les-emplois-que-lia-pourrait-faire-disparaitre-definitivement/",
+   "source": "Siècle Digital",
+   "date": "2026-12-21T14:31:09+00:00",
+   "excerpt": "Le cofondateur de Microsoft, Bill Gates, alerte sur les emplois qui risquent de disparaître définitivement à cause de l’IA dans un futur proche. Bill Gates lance un…"
+  },
+  {
    "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
    "source": "Le Monde Informatique",
    "date": "2026-12-21T12:59:07+00:00",
    "excerpt": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le…"
+  },
+  {
+   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+   "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+   "source": "LeMagIT",
+   "date": "2026-12-21T09:55:00+00:00",
+   "excerpt": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation…"
   },
   {
    "title": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
@@ -28,6 +70,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-21T09:51:12+00:00",
    "excerpt": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
+  },
+  {
+   "title": "Pernod Ricard passe ses agents IA à l’alambic",
+   "link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+   "source": "LeMagIT",
+   "date": "2026-12-21T09:22:00+00:00",
+   "excerpt": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation…"
   },
   {
    "title": "Microsoft avance de deux ans son calendrier post-quantique",
@@ -126,55 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-18T13:00:00+00:00",
    "excerpt": "Meta prévoit de lancer une version de son assistant IA destinée aux grandes entreprises au premier semestre 2027. Pour commercialiser et déployer ses technologies auprès…"
-  },
-  {
-   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T12:03:45+00:00",
-   "excerpt": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au…"
-  },
-  {
-   "title": "IAM : 6 tendances à surveiller en 2027",
-   "link": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
-   "source": "LeMagIT",
-   "date": "2026-12-18T11:59:00+00:00",
-   "excerpt": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des…"
-  },
-  {
-   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
-   "link": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
-   "source": "LeMagIT",
-   "date": "2026-12-18T10:55:00+00:00",
-   "excerpt": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de…"
-  },
-  {
-   "title": "GPT 6-3 recolle les papiers déchiquetés d'Epstein",
-   "link": "https://korben.info/epstein-papiers-dechiquetes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T10:17:45+00:00",
-   "excerpt": "Un développeur dit avoir replacé avec GPT-6.3 Astra 8 768 pièces des papiers déchiquetés d'Epstein. Son comparatif avec le FBI ne repose pas sur la même base, et des…"
-  },
-  {
-   "title": "Anthropic étend les capacités vocales de Claude",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-etend-les-capacites-vocales-de-claude",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T09:13:52+00:00",
-   "excerpt": "Au menu, dictée directement dans les applications, traduction orale en 50 langues et exécution de tâches complexes à la voix. Mais les offres Team et Enterprise restent…"
-  },
-  {
-   "title": "Puces IA : Huawei vise plus de deux millions d'Ascend en 2027 malgré la pénurie de mémoire HBM",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/puces-ia-huawei-vise-plus-de-deux-millions-d-ascend-en-2027-malgre-la-penurie-de-memoire-hbm",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T08:45:00+00:00",
-   "excerpt": "Huawei ambitionne de doubler ses livraisons de processeurs d'intelligence artificielle en 2027 pour gagner du terrain face à Nvidia en Chine. La pénurie de mémoire HBM…"
-  },
-  {
-   "title": "Salesforce développe des agents IA capables d'améliorer ses propres modèles",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/salesforce-developpe-des-agents-ia-capables-d-ameliorer-ses-propres-modeles",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T08:30:00+00:00",
-   "excerpt": "Lors d'une conférence de presse à laquelle a assisté Le Monde Informatique, Salesforce a détaillé ses travaux sur l'automatisation de la R&D en intelligence…"
   }
  ]
 }
