@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:10:46+00:00",
+ "updated": "2026-12-21T07:50:12+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Quand les agents IA d'OpenAI commencent à faire société",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T07:41:19+00:00",
+   "excerpt": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la…"
+  },
   {
    "title": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
@@ -168,13 +175,6 @@
    "source": "Siècle Digital",
    "date": "2026-12-17T14:49:55+00:00",
    "excerpt": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée…"
-  },
-  {
-   "title": "Adobe fait marche arrière et offre aux utilisateurs de Photoshop la possibilité de se passer de l’IA générative",
-   "link": "https://siecledigital.fr/2026/12/17/adobe-fait-marche-arriere-et-offre-aux-utilisateurs-de-photoshop-la-possibilite-de-se-passer-de-lia-generative/",
-   "source": "Siècle Digital",
-   "date": "2026-12-17T14:38:35+00:00",
-   "excerpt": "Pour Photoshop et Lightroom, Adobe permet de désactiver les fonctions d’IA générative. Cette annonce est tout de même étonnante puisque l’éditeur a tout de même proposé…"
   }
  ]
 }
