@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:50:12+00:00",
+ "updated": "2026-12-21T10:21:20+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,34 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T09:52:33+00:00",
+   "excerpt": "Le projet de datacenter de Nscale destiné à Anthropic connaît un nouveau revers. Après l'effondrement partiel d'une structure métallique en Virginie-Occidentale, le…"
+  },
+  {
+   "title": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T09:51:12+00:00",
+   "excerpt": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
+  },
+  {
+   "title": "Microsoft avance de deux ans son calendrier post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-21T08:05:01+00:00",
+   "excerpt": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour…"
+  },
+  {
+   "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+   "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-21T08:00:00+00:00",
+   "excerpt": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte…"
+  },
   {
    "title": "Quand les agents IA d'OpenAI commencent à faire société",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
@@ -147,34 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-18T08:12:09+00:00",
    "excerpt": "Mistral AI a dévoilé le 17 décembre Mistral 5 Nano et Mistral 5 Flash, ses deux premiers modèles de cinquième génération, développés avec Nvidia et proposés en poids…"
-  },
-  {
-   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
-   "link": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
-   "source": "LeMagIT",
-   "date": "2026-12-18T04:25:00+00:00",
-   "excerpt": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences."
-  },
-  {
-   "title": "Cohere lance North Code, une plateforme de développement assisté par IA sous contrôle des entreprises",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-lance-north-code-une-plateforme-de-developpement-assiste-par-ia-sous-controle-des-entreprises",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-17T15:43:58+00:00",
-   "excerpt": "L'éditeur canadien Cohere dévoile North Code, une plateforme de développement logiciel reposant sur des agents IA. Destinée aux grandes entreprises, elle mise sur la…"
-  },
-  {
-   "title": "LinkedIn lance deux nouveaux abonnements Premium pour renforcer la visibilité des entreprises et de leurs dirigeants",
-   "link": "https://siecledigital.fr/2026/12/17/linkedin-lance-deux-nouveaux-abonnements-premium-pour-renforcer-la-visibilite-des-entreprises-et-de-leurs-dirigeants/",
-   "source": "Siècle Digital",
-   "date": "2026-12-17T14:57:46+00:00",
-   "excerpt": "LinkedIn propose deux nouveaux abonnements Premium pour les pages d’entreprise afin de mieux mettre en avant leurs dirigeants et d’accroître leur visibilité sur le…"
-  },
-  {
-   "title": "Google va payer un milliard de dollars pour avoir imposé son intelligence artificielle aux enfants",
-   "link": "https://siecledigital.fr/2026/12/17/google-va-payer-un-milliard-de-dollars-pour-avoir-impose-son-intelligence-artificielle-aux-enfants/",
-   "source": "Siècle Digital",
-   "date": "2026-12-17T14:49:55+00:00",
-   "excerpt": "Une nouvelle fois visé par des poursuites judiciaires, Google vient d’accepter de verser la somme d’un milliard de dollars pour y mettre fin. L’entreprise est accusée…"
   }
  ]
 }
