@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:15:23+00:00",
+ "updated": "2026-12-22T01:33:25+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
+   "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
+   "source": "IT-Connect",
+   "date": "2026-12-21T23:32:52+00:00",
+   "excerpt": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic…"
+  },
+  {
+   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "source": "IT-Connect",
+   "date": "2026-12-21T22:34:02+00:00",
+   "excerpt": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber …"
+  },
   {
    "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
    "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
@@ -161,20 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-18T14:37:28+00:00",
    "excerpt": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers…"
-  },
-  {
-   "title": "Just the Links - L'extension de l'EFF qui vire les résumés IA",
-   "link": "https://korben.info/eff-just-the-links-resumes-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T14:24:19+00:00",
-   "excerpt": "L'EFF sort une extension libre qui retire les résumés IA de Google et Bing en modifiant l'adresse de recherche. Côté Google, l'astuce n'a rien d'officiel."
-  },
-  {
-   "title": "Data centers : l'explosion de la demande électrique menace la stabilité des réseaux",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/data-centers-l-explosion-de-la-demande-electrique-menace-la-stabilite-des-reseaux",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T13:33:24+00:00",
-   "excerpt": "L'essor des centres de données, alimenté par les besoins croissants de l’IA, met sous pression le réseau électrique américain. PJM, qui dessert près de 67 millions de…"
   }
  ]
 }
