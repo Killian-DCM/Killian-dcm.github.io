@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:29:08+00:00",
+ "updated": "2026-12-22T16:11:44+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,41 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T15:25:19+00:00",
+   "excerpt": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22…"
+  },
+  {
+   "title": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
+   "link": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
+   "source": "Siècle Digital",
+   "date": "2026-12-22T14:38:56+00:00",
+   "excerpt": "Certains professionnels ont tendance à dire qu’il ne faut pas toujours écouter Google, car ses directives ne sont pas forcément les bonnes. Cela semble se confirmer avec…"
+  },
+  {
+   "title": "Les cyberattaques se multiplient contre les banques françaises et l’IA pourrait aggraver la situation",
+   "link": "https://siecledigital.fr/2026/12/22/les-cyberattaques-se-multiplient-contre-les-banques-francaises-et-lia-pourrait-aggraver-la-situation/",
+   "source": "Siècle Digital",
+   "date": "2026-12-22T14:27:52+00:00",
+   "excerpt": "Les IA s’améliorent de jour en jour et pourraient menacer la sécurité du système bancaire. Les autorités financières s’inquiètent notamment de leur utilisation par les…"
+  },
+  {
+   "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T13:55:30+00:00",
+   "excerpt": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz…"
+  },
+  {
+   "title": "SAP veut racheter Pigment pour accélérer dans l'IA d'entreprise",
+   "link": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T13:34:18+00:00",
+   "excerpt": "L'éditeur allemand SAP est entré en négociations exclusives pour acquérir Pigment, une start-up française spécialisée dans la planification d'entreprise et…"
+  },
   {
    "title": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
    "link": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
@@ -51,11 +86,25 @@
    "excerpt": "Sur le test Binary ExploitBench, GPT-6.2 Cyber compare deux versions compilées d'un logiciel, avant et après correctif, puis exploite la faille dans 93,3 % des…"
   },
   {
+   "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+   "link": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+   "source": "LeMagIT",
+   "date": "2026-12-22T09:23:00+00:00",
+   "excerpt": "Pour mieux se protéger contre le détournement des technologies d’IA par la Chine, la loi Exports Controls Modernization Act interdit l’export de GPU aux adversaires, les…"
+  },
+  {
    "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
    "source": "Le Monde Informatique",
    "date": "2026-12-22T09:14:46+00:00",
    "excerpt": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une…"
+  },
+  {
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
+   "link": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
+   "source": "LeMagIT",
+   "date": "2026-12-22T08:41:00+00:00",
+   "excerpt": "Si la communauté scientifique est vent debout contre Anthropic, le fournisseur a quelques arguments pour convaincre ses clients d’utiliser Claude Opus et Sonnet 5.6. À…"
   },
   {
    "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
@@ -126,55 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-21T15:37:27+00:00",
    "excerpt": "OpenAI lance Voyager, un programme donnant à certaines entreprises et organisations de recherche accès à ses modèles d'IA les plus avancés avant leur éventuelle…"
-  },
-  {
-   "title": "Yann LeCun, Clément Delangue et Elon Musk contestent les restrictions de Claude sur la recherche en IA",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T14:52:05+00:00",
-   "excerpt": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans…"
-  },
-  {
-   "title": "Avec Muse Video 2, Meta repousse les limites du réalisme des vidéos générées par IA",
-   "link": "https://siecledigital.fr/2026/12/21/avec-muse-video-2-meta-repousse-les-limites-du-realisme-des-videos-generees-par-ia/",
-   "source": "Siècle Digital",
-   "date": "2026-12-21T14:51:39+00:00",
-   "excerpt": "Mark Zuckerberg vient de dévoiler les deux derniers modèles phares de Meta, Muse Video 2 et Muse Image 2. Des nouveautés qui permettent au groupe de repousser les…"
-  },
-  {
-   "title": "Bill Gates alerte sur les emplois que l’IA pourrait faire disparaître définitivement",
-   "link": "https://siecledigital.fr/2026/12/21/bill-gates-alerte-sur-les-emplois-que-lia-pourrait-faire-disparaitre-definitivement/",
-   "source": "Siècle Digital",
-   "date": "2026-12-21T14:31:09+00:00",
-   "excerpt": "Le cofondateur de Microsoft, Bill Gates, alerte sur les emplois qui risquent de disparaître définitivement à cause de l’IA dans un futur proche. Bill Gates lance un…"
-  },
-  {
-   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T12:59:07+00:00",
-   "excerpt": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le…"
-  },
-  {
-   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
-   "link": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
-   "source": "LeMagIT",
-   "date": "2026-12-21T09:55:00+00:00",
-   "excerpt": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation…"
-  },
-  {
-   "title": "Nscale : un effondrement partiel fragilise le chantier de son datacenter destiné à Anthropic",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/nscale-un-effondrement-partiel-fragilise-le-chantier-de-son-datacenter-destine-a-anthropic",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T09:52:33+00:00",
-   "excerpt": "Le projet de datacenter de Nscale destiné à Anthropic connaît un nouveau revers. Après l'effondrement partiel d'une structure métallique en Virginie-Occidentale, le…"
-  },
-  {
-   "title": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-devoile-rattle-un-langage-pour-verifier-le-code-genere-par-l-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T09:51:12+00:00",
-   "excerpt": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
   }
  ]
 }
