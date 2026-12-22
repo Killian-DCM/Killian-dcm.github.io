@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:33:25+00:00",
+ "updated": "2026-12-22T07:38:26+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
+   "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
+   "source": "IT-Connect",
+   "date": "2026-12-22T06:00:00+00:00",
+   "excerpt": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post…"
+  },
   {
    "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
    "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
@@ -168,13 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-18T14:55:00+00:00",
    "excerpt": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère…"
-  },
-  {
-   "title": "Vsora, la puce IA française qui veut bousculer Nvidia sur le marché de l'inférence",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/vsora-la-puce-ia-francaise-qui-veut-bousculer-nvidia-sur-le-marche-de-l-inference",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T14:37:28+00:00",
-   "excerpt": "Basée à Meudon, la jeune pousse française Vsora prépare la commercialisation de Jotunn8, un processeur conçu pour accélérer l'inférence IA dans les data centers…"
   }
  ]
 }
