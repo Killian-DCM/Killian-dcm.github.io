@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:38:26+00:00",
+ "updated": "2026-12-22T10:12:46+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,48 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "GPT-6.2 Cyber retrouve les failles corrigées",
+   "link": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-22T09:30:55+00:00",
+   "excerpt": "Sur le test Binary ExploitBench, GPT-6.2 Cyber compare deux versions compilées d'un logiciel, avant et après correctif, puis exploite la faille dans 93,3 % des…"
+  },
+  {
+   "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T09:14:46+00:00",
+   "excerpt": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une…"
+  },
+  {
+   "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T08:40:00+00:00",
+   "excerpt": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses…"
+  },
+  {
+   "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T08:30:00+00:00",
+   "excerpt": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs…"
+  },
+  {
+   "title": "Orchestration des agents IA : les nouveaux défis de la supply chain",
+   "link": "https://www.lemondeinformatique.fr/it-direction/orchestration-des-agents-ia-les-nouveaux-defis-de-la-supply-chain",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T08:00:00+00:00",
+   "excerpt": "L'intégration de l'IA dans la supply chain soulève plusieurs défis techniques et organisationnels. Gaël Ramaen, SVP Strategic Business Transformation chez RELEX…"
+  },
+  {
+   "title": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T07:30:00+00:00",
+   "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification…"
+  },
   {
    "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
    "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
@@ -133,48 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-20T18:12:57+00:00",
    "excerpt": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le…"
-  },
-  {
-   "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
-   "link": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-20T16:32:40+00:00",
-   "excerpt": "Pas un code officiel d'EA : une décompilation menée avec des agents Claude, fonction par fonction. L'exécutable identique exige les ressources de votre copie."
-  },
-  {
-   "title": "Google lance Gemini Helium, un modèle taillé pour les architectures multi-agents",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T17:38:02+00:00",
-   "excerpt": "Avec Gemini Helium, Google enrichit son offre de modèles d’intelligence artificielle destinés à l’automatisation des processus métiers et au développement logiciel. Le…"
-  },
-  {
-   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-18T15:54:19+00:00",
-   "excerpt": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients…"
-  },
-  {
-   "title": "IA en entreprise : pourquoi le choix des usages compte davantage que celui des technologies",
-   "link": "https://siecledigital.fr/2026/12/18/ia-en-entreprise-pourquoi-le-choix-des-usages-compte-davantage-que-celui-des-technologies/",
-   "source": "Siècle Digital",
-   "date": "2026-12-18T15:44:23+00:00",
-   "excerpt": "L’intelligence artificielle est un sujet brûlant et très nombreuses sont les entreprises qui se questionnent sur les technologies et les comportements à adopter. Quel…"
-  },
-  {
-   "title": "TableTop-Beamer - Pour animer vos jeux de plateau",
-   "link": "https://korben.info/tabletop-beamer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-18T15:04:25+00:00",
-   "excerpt": "TableTop-Beamer anime vos plateaux avec un projecteur courte focale au plafond, un Raspberry Pi et un PC sous Linux ou Windows. Caméra et adversaire IA sont réservés à…"
-  },
-  {
-   "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
-   "link": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
-   "source": "LeMagIT",
-   "date": "2026-12-18T14:55:00+00:00",
-   "excerpt": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère…"
   }
  ]
 }
