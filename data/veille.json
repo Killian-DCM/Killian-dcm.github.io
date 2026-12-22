@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:12:46+00:00",
+ "updated": "2026-12-22T13:29:08+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,41 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
+   "link": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T12:31:20+00:00",
+   "excerpt": "Selon une étude de Bain & Company, 77 % des entreprises ayant expérimenté ou déployé des agents IA ont déjà subi des dépenses imprévues. Malgré cette dérive, les…"
+  },
+  {
+   "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T11:44:32+00:00",
+   "excerpt": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion…"
+  },
+  {
+   "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T11:08:27+00:00",
+   "excerpt": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser…"
+  },
+  {
+   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T10:49:57+00:00",
+   "excerpt": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire…"
+  },
+  {
+   "title": "OpenAI lance GPT-6.2 Cyber",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-lance-gpt-6-2-cyber",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-22T10:30:30+00:00",
+   "excerpt": "Avec GPT-6.2 Cyber, OpenAI renforce son offensive sur le marché de la cybersécurité. Le modèle spécialisé dans la recherche de vulnérabilités et le développement de…"
+  },
   {
    "title": "GPT-6.2 Cyber retrouve les failles corrigées",
    "link": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -140,41 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-21T09:51:12+00:00",
    "excerpt": "Ce langage inspiré de Rust associe contrats de programmation et preuves mathématiques pour vérifier la correction des applications jusqu'au code machine."
-  },
-  {
-   "title": "Pernod Ricard passe ses agents IA à l’alambic",
-   "link": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
-   "source": "LeMagIT",
-   "date": "2026-12-21T09:22:00+00:00",
-   "excerpt": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation…"
-  },
-  {
-   "title": "Microsoft avance de deux ans son calendrier post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T08:05:01+00:00",
-   "excerpt": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour…"
-  },
-  {
-   "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
-   "link": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-21T08:00:00+00:00",
-   "excerpt": "J’ai fait passer Saarbar sur le code de mon nouveau projet : installation depuis les sources, accès en lecture seule au dépôt, sept avis remontés, et ce qu’il apporte…"
-  },
-  {
-   "title": "Quand les agents IA d'OpenAI commencent à faire société",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/quand-les-agents-ia-d-openai-commencent-a-faire-societe",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-21T07:41:19+00:00",
-   "excerpt": "Chargés d'optimiser des puces électroniques, plusieurs dizaines d'agents IA d'OpenAI ont progressivement délaissé une partie de leurs travaux pour composer de la…"
-  },
-  {
-   "title": "Anthropic restreint l'usage de Claude pour la recherche et l'entraînement des LLM",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-restreint-l-usage-de-claude-pour-la-recherche-et-l-entrainement-des-llm",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-20T18:12:57+00:00",
-   "excerpt": "Anthropic ralentit la progression des capacités de Claude en matière de conception et d'optimisation des grands modèles de langage. À partir du prochain Claude Opus, le…"
   }
  ]
 }
