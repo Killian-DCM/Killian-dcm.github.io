@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:13:01+00:00",
+ "updated": "2026-12-23T13:28:51+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,27 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "J'ai remplacé mon fidèle Apple Studio Display par cet écran 6K de 31,5 pouces à prix canon",
+   "link": "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-23T12:59:06+00:00",
+   "excerpt": "JAPANNEXT propose un écran mat de 31,5 pouces en 6K (6016 x 3384, 60 Hz) à moins de 900 euros, avec environ 219 pixels par pouce. Il offre USB-C avec recharge jusqu'à 90…"
+  },
+  {
+   "title": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T12:02:42+00:00",
+   "excerpt": "De l'Inde à l'Australie, les besoins en électricité et en connectivité des infrastructures de calcul orientent les investissements dans les réseaux sous-marins. Sur…"
+  },
+  {
+   "title": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
+   "link": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T10:12:49+00:00",
+   "excerpt": "L'éditeur spécialisé dans la synthèse vocale étend son offre aux usages bureautiques avec ElevenAI. Cette application pour Mac combine dictée vocale, transcription de…"
+  },
   {
    "title": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
    "link": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
@@ -154,27 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-22T08:40:00+00:00",
    "excerpt": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses…"
-  },
-  {
-   "title": "Claude Opus et Sonnet 5.6 : Anthropic améliore les performances et restreint les usages sensibles",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-et-sonnet-5-6-anthropic-ameliore-les-performances-et-restreint-les-usages-sensibles",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T08:30:00+00:00",
-   "excerpt": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic améliore les capacités de ses modèles en développement logiciel agentique et en raisonnement visuel, sans augmenter leurs…"
-  },
-  {
-   "title": "Orchestration des agents IA : les nouveaux défis de la supply chain",
-   "link": "https://www.lemondeinformatique.fr/it-direction/orchestration-des-agents-ia-les-nouveaux-defis-de-la-supply-chain",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T08:00:00+00:00",
-   "excerpt": "L'intégration de l'IA dans la supply chain soulève plusieurs défis techniques et organisationnels. Gaël Ramaen, SVP Strategic Business Transformation chez RELEX…"
-  },
-  {
-   "title": "Claude Opus 5.6 mobilise des agents IA pour empêcher une fusion de code",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/claude-opus-5-6-mobilise-des-agents-ia-pour-empecher-une-fusion-de-code",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T07:30:00+00:00",
-   "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification…"
   }
  ]
 }
