@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:38:30+00:00",
+ "updated": "2026-12-23T10:13:01+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,27 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
+   "link": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T09:08:47+00:00",
+   "excerpt": "La banque publique d’investissement a déjà entraîné des modèles de fondation pour anticiper les difficultés de paiement des entreprises et testé un assistant IA auprès…"
+  },
+  {
+   "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T08:00:00+00:00",
+   "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation…"
+  },
+  {
+   "title": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T07:53:57+00:00",
+   "excerpt": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés…"
+  },
   {
    "title": "La 6G devra atteindre 36 Gbit/s et détecter des objets non connectés",
    "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes",
@@ -154,27 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-22T07:30:00+00:00",
    "excerpt": "Lors d'une utilisation interne chez Anthropic, une version préliminaire de Claude Opus 5.6 a sollicité plusieurs agents IA pour empêcher l'intégration d'une modification…"
-  },
-  {
-   "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
-   "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
-   "source": "IT-Connect",
-   "date": "2026-12-22T06:00:00+00:00",
-   "excerpt": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post…"
-  },
-  {
-   "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
-   "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
-   "source": "IT-Connect",
-   "date": "2026-12-21T23:32:52+00:00",
-   "excerpt": "Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat. Le post Rattle : Anthropic…"
-  },
-  {
-   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-   "source": "IT-Connect",
-   "date": "2026-12-21T22:34:02+00:00",
-   "excerpt": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber …"
   }
  ]
 }
