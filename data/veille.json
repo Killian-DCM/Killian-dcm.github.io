@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:59:22+00:00",
+ "updated": "2026-12-23T07:38:30+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "La 6G devra atteindre 36 Gbit/s et détecter des objets non connectés",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-23T07:05:59+00:00",
+   "excerpt": "L'Union internationale des télécommunications a arrêté les exigences techniques qui serviront à évaluer les technologies candidates à la 6G. Au-delà des gains de débit…"
+  },
   {
    "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
    "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
@@ -168,13 +175,6 @@
    "source": "IT-Connect",
    "date": "2026-12-21T22:34:02+00:00",
    "excerpt": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber …"
-  },
-  {
-   "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
-   "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
-   "source": "IT-Connect",
-   "date": "2026-12-21T18:10:00+00:00",
-   "excerpt": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google. Le post…"
   }
  ]
 }
