@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:28:51+00:00",
+ "updated": "2026-12-23T16:11:48+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
+   "link": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
+   "source": "Siècle Digital",
+   "date": "2026-12-23T15:04:37+00:00",
+   "excerpt": "Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont…"
+  },
+  {
+   "title": "Meta lance Muse Network pour permettre aux assistants IA de communiquer entre eux",
+   "link": "https://siecledigital.fr/2026/12/23/meta-lance-muse-network-pour-permettre-aux-assistants-ia-de-communiquer-entre-eux/",
+   "source": "Siècle Digital",
+   "date": "2026-12-23T15:01:12+00:00",
+   "excerpt": "Dotés de nouvelles compétences, les agents IA de Meta peuvent désormais discuter entre eux pour accomplir des tâches. Baptisée Muse Network, cette nouvelle…"
+  },
   {
    "title": "J'ai remplacé mon fidèle Apple Studio Display par cet écran 6K de 31,5 pouces à prix canon",
    "link": "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -161,20 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-22T09:14:46+00:00",
    "excerpt": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une…"
-  },
-  {
-   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
-   "link": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
-   "source": "LeMagIT",
-   "date": "2026-12-22T08:41:00+00:00",
-   "excerpt": "Si la communauté scientifique est vent debout contre Anthropic, le fournisseur a quelques arguments pour convaincre ses clients d’utiliser Claude Opus et Sonnet 5.6. À…"
-  },
-  {
-   "title": "Avec Voxtral 3.1, Mistral AI talonne Microsoft dans la transcription en français",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/avec-voxtral-3-1-mistral-ai-talonne-microsoft-dans-la-transcription-en-francais",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T08:40:00+00:00",
-   "excerpt": "En deux mois, Mistral AI a réduit de 57 % le taux d’erreur de son modèle de transcription en français, selon les tests de David AI. La start-up améliore également ses…"
   }
  ]
 }
