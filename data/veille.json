@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:28:43+00:00",
+ "updated": "2026-12-24T16:10:22+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,55 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
+   "link": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T16:00:00+00:00",
+   "excerpt": "Le tribunal d'Amsterdam estime que les lunettes connectées de Meta ne protègent pas suffisamment les personnes susceptibles d'être filmées à leur insu. Il interdit…"
+  },
+  {
+   "title": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
+   "link": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T15:23:08+00:00",
+   "excerpt": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier…"
+  },
+  {
+   "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+   "link": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T14:17:25+00:00",
+   "excerpt": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de…"
+  },
+  {
+   "title": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
+   "link": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T13:34:55+00:00",
+   "excerpt": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de…"
+  },
+  {
+   "title": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
+   "link": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T13:32:54+00:00",
+   "excerpt": "Meta n’aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d’IA, mais aurait aussi participé à ce que les plaignants présentent comme la…"
+  },
+  {
+   "title": "ChatGPT sait désormais générer des bruitages, des musiques et des voix à partir d’un simple texte",
+   "link": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T13:30:28+00:00",
+   "excerpt": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à…"
+  },
+  {
+   "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+   "link": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T13:30:00+00:00",
+   "excerpt": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant…"
+  },
   {
    "title": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit pas",
    "link": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
@@ -28,6 +77,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-24T10:45:00+00:00",
    "excerpt": "L’intelligence est la capacité de comprendre une situation, de tirer parti de l’expérience et de s’adapter à l’imprévu. Comment exercer ces facultés avec l’IA ? Une…"
+  },
+  {
+   "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+   "link": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+   "source": "LeMagIT",
+   "date": "2026-12-24T10:09:00+00:00",
+   "excerpt": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès…"
   },
   {
    "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
@@ -119,62 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-23T11:24:00+00:00",
    "excerpt": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du…"
-  },
-  {
-   "title": "ElevenLabs lance ElevenAI, un assistant IA pour automatiser les comptes rendus de réunion",
-   "link": "https://www.lemondeinformatique.fr/applications-developpement/elevenlabs-lance-elevenai-un-assistant-ia-pour-automatiser-les-comptes-rendus-de-reunion",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T10:12:49+00:00",
-   "excerpt": "L'éditeur spécialisé dans la synthèse vocale étend son offre aux usages bureautiques avec ElevenAI. Cette application pour Mac combine dictée vocale, transcription de…"
-  },
-  {
-   "title": "Bpifrance crée un laboratoire de recherche en IA appliquée aux métiers bancaires",
-   "link": "https://www.lemondeinformatique.fr/it-direction/bpifrance-cree-un-laboratoire-de-recherche-en-ia-appliquee-aux-metiers-bancaires",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T09:08:47+00:00",
-   "excerpt": "La banque publique d’investissement a déjà entraîné des modèles de fondation pour anticiper les difficultés de paiement des entreprises et testé un assistant IA auprès…"
-  },
-  {
-   "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T08:00:00+00:00",
-   "excerpt": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation…"
-  },
-  {
-   "title": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T07:53:57+00:00",
-   "excerpt": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés…"
-  },
-  {
-   "title": "La 6G devra atteindre 36 Gbit/s et détecter des objets non connectés",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/la-6g-devra-atteindre-36-gbit-s-et-detecter-des-objets-non-connectes",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T07:05:59+00:00",
-   "excerpt": "L'Union internationale des télécommunications a arrêté les exigences techniques qui serviront à évaluer les technologies candidates à la 6G. Au-delà des gains de débit…"
-  },
-  {
-   "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
-   "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
-   "source": "IT-Connect",
-   "date": "2026-12-22T20:00:00+00:00",
-   "excerpt": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis. Le post Test VZMORE iX9…"
-  },
-  {
-   "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
-   "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
-   "source": "IT-Connect",
-   "date": "2026-12-22T19:00:00+00:00",
-   "excerpt": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point. Le post…"
-  },
-  {
-   "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T15:25:19+00:00",
-   "excerpt": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22…"
   }
  ]
 }
