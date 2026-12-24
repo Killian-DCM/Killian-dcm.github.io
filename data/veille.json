@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:10:22+00:00",
+ "updated": "2026-12-24T19:14:34+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -70,6 +70,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-24T12:30:00+00:00",
    "excerpt": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de…"
+  },
+  {
+   "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+   "link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+   "source": "LeMagIT",
+   "date": "2026-12-24T11:20:00+00:00",
+   "excerpt": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger…"
   },
   {
    "title": "Huit façons d’apprendre avec l’IA au travail",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-23T12:02:42+00:00",
    "excerpt": "De l'Inde à l'Australie, les besoins en électricité et en connectivité des infrastructures de calcul orientent les investissements dans les réseaux sous-marins. Sur…"
-  },
-  {
-   "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
-   "link": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
-   "source": "LeMagIT",
-   "date": "2026-12-23T11:24:00+00:00",
-   "excerpt": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du…"
   }
  ]
 }
