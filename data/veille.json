@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:59:52+00:00",
+ "updated": "2026-12-24T10:12:32+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,27 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T10:00:00+00:00",
+   "excerpt": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur…"
+  },
+  {
+   "title": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
+   "link": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T09:05:17+00:00",
+   "excerpt": "Dans une mise à jour de sa documentation technique, Anthropic détaille les conditions d'export des données de Claude Meetings et de Claude Duet. L'éditeur précise…"
+  },
+  {
+   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T08:00:00+00:00",
+   "excerpt": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence…"
+  },
   {
    "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
    "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
@@ -154,27 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-22T13:34:18+00:00",
    "excerpt": "L'éditeur allemand SAP est entré en négociations exclusives pour acquérir Pigment, une start-up française spécialisée dans la planification d'entreprise et…"
-  },
-  {
-   "title": "Agents IA : les entreprises face à une explosion des coûts difficile à maîtriser",
-   "link": "https://www.lemondeinformatique.fr/it-direction/agents-ia-les-entreprises-face-a-une-explosion-des-couts-difficile-a-maitriser",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T12:31:20+00:00",
-   "excerpt": "Selon une étude de Bain & Company, 77 % des entreprises ayant expérimenté ou déployé des agents IA ont déjà subi des dépenses imprévues. Malgré cette dérive, les…"
-  },
-  {
-   "title": "Box étend les capacités agentiques de Claude aux contenus d'entreprise",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/box-etend-les-capacites-agentiques-de-claude-aux-contenus-d-entreprise",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T11:44:32+00:00",
-   "excerpt": "Box enrichit son plugin pour Claude afin de permettre aux agents IA de traiter des fichiers complexes et d'enregistrer leurs productions dans sa plateforme de gestion…"
-  },
-  {
-   "title": "Meta déploie Muse Network pour faire collaborer les assistants IA entre eux",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/meta-deploie-muse-network-pour-faire-collaborer-les-assistants-ia-entre-eux",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T11:08:27+00:00",
-   "excerpt": "Meta veut faire communiquer les assistants IA personnels sans que leurs utilisateurs aient à coordonner chaque échange. Avec Muse Network, les agents peuvent organiser…"
   }
  ]
 }
