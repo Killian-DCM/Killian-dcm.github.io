@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:12:32+00:00",
+ "updated": "2026-12-24T13:28:43+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,27 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit pas",
+   "link": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
+   "source": "Siècle Digital",
+   "date": "2026-12-24T13:28:19+00:00",
+   "excerpt": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs…"
+  },
+  {
+   "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T12:30:00+00:00",
+   "excerpt": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de…"
+  },
+  {
+   "title": "Huit façons d’apprendre avec l’IA au travail",
+   "link": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-24T10:45:00+00:00",
+   "excerpt": "L’intelligence est la capacité de comprendre une situation, de tirer parti de l’expérience et de s’adapter à l’imprévu. Comment exercer ces facultés avec l’IA ? Une…"
+  },
   {
    "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
@@ -28,6 +49,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-24T08:00:00+00:00",
    "excerpt": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence…"
+  },
+  {
+   "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+   "link": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+   "source": "LeMagIT",
+   "date": "2026-12-24T06:33:00+00:00",
+   "excerpt": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont…"
   },
   {
    "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
@@ -147,34 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-22T15:25:19+00:00",
    "excerpt": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22…"
-  },
-  {
-   "title": "Google reconnaît les effets néfastes de l’IA sur le trafic des sites web puis se rétracte",
-   "link": "https://siecledigital.fr/2026/12/22/google-reconnait-les-effets-nefastes-de-lia-sur-le-trafic-des-sites-web-puis-se-retracte/",
-   "source": "Siècle Digital",
-   "date": "2026-12-22T14:38:56+00:00",
-   "excerpt": "Certains professionnels ont tendance à dire qu’il ne faut pas toujours écouter Google, car ses directives ne sont pas forcément les bonnes. Cela semble se confirmer avec…"
-  },
-  {
-   "title": "Les cyberattaques se multiplient contre les banques françaises et l’IA pourrait aggraver la situation",
-   "link": "https://siecledigital.fr/2026/12/22/les-cyberattaques-se-multiplient-contre-les-banques-francaises-et-lia-pourrait-aggraver-la-situation/",
-   "source": "Siècle Digital",
-   "date": "2026-12-22T14:27:52+00:00",
-   "excerpt": "Les IA s’améliorent de jour en jour et pourraient menacer la sécurité du système bancaire. Les autorités financières s’inquiètent notamment de leur utilisation par les…"
-  },
-  {
-   "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T13:55:30+00:00",
-   "excerpt": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz…"
-  },
-  {
-   "title": "SAP veut racheter Pigment pour accélérer dans l'IA d'entreprise",
-   "link": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-22T13:34:18+00:00",
-   "excerpt": "L'éditeur allemand SAP est entré en négociations exclusives pour acquérir Pigment, une start-up française spécialisée dans la planification d'entreprise et…"
   }
  ]
 }
