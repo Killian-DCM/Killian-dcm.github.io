@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:14:34+00:00",
+ "updated": "2026-12-26T09:58:13+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+   "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-26T08:40:03+00:00",
+   "excerpt": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots."
+  },
   {
    "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
    "link": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
@@ -168,13 +175,6 @@
    "source": "Korben",
    "date": "2026-12-23T12:59:06+00:00",
    "excerpt": "JAPANNEXT propose un écran mat de 31,5 pouces en 6K (6016 x 3384, 60 Hz) à moins de 900 euros, avec environ 219 pixels par pouce. Il offre USB-C avec recharge jusqu'à 90…"
-  },
-  {
-   "title": "En 2026, les datacenters IA redessinent la carte des câbles sous-marins",
-   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/en-2026-les-datacenters-ia-redessinent-la-carte-des-cables-sous-marins",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T12:02:42+00:00",
-   "excerpt": "De l'Inde à l'Australie, les besoins en électricité et en connectivité des infrastructures de calcul orientent les investissements dans les réseaux sous-marins. Sur…"
   }
  ]
 }
