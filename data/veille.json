@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:58:13+00:00",
+ "updated": "2026-12-27T19:09:59+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+   "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+   "source": "IT-Connect",
+   "date": "2026-12-27T18:39:00+00:00",
+   "excerpt": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les…"
+  },
   {
    "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
    "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -168,13 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-23T13:51:00+00:00",
    "excerpt": "Le système mis au point par la startup belge stocke sur SSD la mémoire brute d’un GPU. Au-delà du KV cache qui sauvegardait déjà l’historique d’une conversation, Galahad…"
-  },
-  {
-   "title": "J'ai remplacé mon fidèle Apple Studio Display par cet écran 6K de 31,5 pouces à prix canon",
-   "link": "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-23T12:59:06+00:00",
-   "excerpt": "JAPANNEXT propose un écran mat de 31,5 pouces en 6K (6016 x 3384, 60 Hz) à moins de 900 euros, avec environ 219 pixels par pouce. Il offre USB-C avec recharge jusqu'à 90…"
   }
  ]
 }
