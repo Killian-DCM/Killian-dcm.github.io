@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:35:12+00:00",
+ "updated": "2026-12-28T16:13:05+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T14:32:02+00:00",
+   "excerpt": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci…"
+  },
+  {
+   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-28T14:12:00+00:00",
+   "excerpt": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de…"
+  },
   {
    "title": "Mario saute et c'est l'IA qui pilote",
    "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -21,6 +35,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-28T10:33:47+00:00",
    "excerpt": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus…"
+  },
+  {
+   "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+   "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+   "source": "LeMagIT",
+   "date": "2026-12-28T08:55:00+00:00",
+   "excerpt": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data…"
   },
   {
    "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
@@ -154,27 +175,6 @@
    "source": "IT-Connect",
    "date": "2026-12-23T21:17:24+00:00",
    "excerpt": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise. Le post…"
-  },
-  {
-   "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
-   "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-   "source": "IT-Connect",
-   "date": "2026-12-23T17:00:00+00:00",
-   "excerpt": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code. Le post Claude Code : comment…"
-  },
-  {
-   "title": "Nvidia prépare une direction collégiale en cas de départ de Jensen Huang",
-   "link": "https://www.lemondeinformatique.fr/it-direction/nvidia-prepare-une-direction-collegiale-en-cas-de-depart-de-jensen-huang",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-23T16:11:09+00:00",
-   "excerpt": "La démission temporaire de Jensen Huang en novembre a conduit Nvidia à revoir son plan de succession. Une équipe de dirigeants assurera la continuité des activités en…"
-  },
-  {
-   "title": "Face à ChatGPT, l’Assurance maladie prépare son propre assistant IA dédié à la santé",
-   "link": "https://siecledigital.fr/2026/12/23/face-a-chatgpt-lassurance-maladie-prepare-son-propre-assistant-ia/",
-   "source": "Siècle Digital",
-   "date": "2026-12-23T15:04:37+00:00",
-   "excerpt": "Alors que de plus en plus d’internautes utilisent des outils comme ChatGPT pour des questions de santé, l’Assurance maladie prépare son propre assistant IA gratuit, dont…"
   }
  ]
 }
