@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:17:18+00:00",
+ "updated": "2026-12-29T07:44:21+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+   "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T07:26:22+00:00",
+   "excerpt": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos…"
+  },
   {
    "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
    "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-24T10:00:00+00:00",
    "excerpt": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur…"
-  },
-  {
-   "title": "Anthropic précise quelles données les entreprises peuvent extraire de Claude",
-   "link": "https://www.lemondeinformatique.fr/it-direction/anthropic-precise-quelles-donnees-les-entreprises-peuvent-extraire-de-claude",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T09:05:17+00:00",
-   "excerpt": "Dans une mise à jour de sa documentation technique, Anthropic détaille les conditions d'export des données de Claude Meetings et de Claude Duet. L'éditeur précise…"
   }
  ]
 }
