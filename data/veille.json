@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:15:31+00:00",
+ "updated": "2026-12-29T13:28:44+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T12:10:15+00:00",
+   "excerpt": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un…"
+  },
+  {
+   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T11:32:24+00:00",
+   "excerpt": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs…"
+  },
   {
    "title": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
    "link": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
@@ -100,7 +114,7 @@
    "excerpt": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus…"
   },
   {
-   "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+   "title": "SecNumCloud : France 2030 met 75 millions € pour développer les services d’IA « de confiance »",
    "link": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
    "source": "LeMagIT",
    "date": "2026-12-28T08:55:00+00:00",
@@ -161,20 +175,6 @@
    "source": "Siècle Digital",
    "date": "2026-12-24T13:30:28+00:00",
    "excerpt": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à…"
-  },
-  {
-   "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
-   "link": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T13:30:00+00:00",
-   "excerpt": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant…"
-  },
-  {
-   "title": "La fin du SaaS annoncée avec l’IA ? Ce célèbre investisseur de la tech n’y croit pas",
-   "link": "https://siecledigital.fr/2026/12/24/la-fin-du-saas-annoncee-avec-lia-ce-celebre-investisseur-de-la-tech-ny-croit-pas/",
-   "source": "Siècle Digital",
-   "date": "2026-12-24T13:28:19+00:00",
-   "excerpt": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs…"
   }
  ]
 }
