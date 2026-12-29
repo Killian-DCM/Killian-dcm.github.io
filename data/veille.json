@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:44:21+00:00",
+ "updated": "2026-12-29T10:15:31+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,41 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
+   "link": "https://www.lemondeinformatique.fr/applications-developpement/avec-codex-cloud-openai-permet-de-prototyper-des-applications-ios-sans-xcode",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T09:18:14+00:00",
+   "excerpt": "OpenAI enrichit son agent de codage d'une fonction de prévisualisation interactive des applications pour iPhone et iPad. Les développeurs peuvent tester de nouvelles…"
+  },
+  {
+   "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T09:14:34+00:00",
+   "excerpt": "Google DeepMind déploie de nouvelles protections sur ses modèles Gemini Carbon et Neon afin d'empêcher leur utilisation pour affaiblir les systèmes de chiffrement. Cette…"
+  },
+  {
+   "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T08:06:34+00:00",
+   "excerpt": "Le PDG de Microsoft préconise de dissocier les capacités des agents d'intelligence artificielle de leurs droits d'action sur les systèmes informatiques. Il plaide…"
+  },
+  {
+   "title": "J'ai testé Tinydroid, le Wine des applis Android",
+   "link": "https://korben.info/tinydroid-applis-android-50-mo.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T08:04:52+00:00",
+   "excerpt": "Tinydroid lance des applis Android 11 sous Windows et Linux sans émuler un téléphone. Sur six applis libres essayées, quatre ont pris moins de 40 Mo de RAM, hors…"
+  },
+  {
+   "title": "Qu'est-ce que je fais en ce moment ?",
+   "link": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T07:38:27+00:00",
+   "excerpt": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai…"
+  },
   {
    "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
    "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -140,41 +175,6 @@
    "source": "Siècle Digital",
    "date": "2026-12-24T13:28:19+00:00",
    "excerpt": "Alors que le développement de l’intelligence artificielle fait craindre la disparition du SaaS, le célèbre investisseur de la tech Ashton Kutcher avance plusieurs…"
-  },
-  {
-   "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T12:30:00+00:00",
-   "excerpt": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de…"
-  },
-  {
-   "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
-   "link": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
-   "source": "LeMagIT",
-   "date": "2026-12-24T11:20:00+00:00",
-   "excerpt": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger…"
-  },
-  {
-   "title": "Huit façons d’apprendre avec l’IA au travail",
-   "link": "https://www.lemondeinformatique.fr/it-direction/huit-facons-d-apprendre-avec-l-ia-au-travail",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T10:45:00+00:00",
-   "excerpt": "L’intelligence est la capacité de comprendre une situation, de tirer parti de l’expérience et de s’adapter à l’imprévu. Comment exercer ces facultés avec l’IA ? Une…"
-  },
-  {
-   "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
-   "link": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
-   "source": "LeMagIT",
-   "date": "2026-12-24T10:09:00+00:00",
-   "excerpt": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès…"
-  },
-  {
-   "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T10:00:00+00:00",
-   "excerpt": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur…"
   }
  ]
 }
