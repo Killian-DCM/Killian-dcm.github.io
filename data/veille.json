@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:28:44+00:00",
+ "updated": "2026-12-29T16:11:47+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,48 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T15:28:04+00:00",
+   "excerpt": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses…"
+  },
+  {
+   "title": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T15:15:50+00:00",
+   "excerpt": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre…"
+  },
+  {
+   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T14:00:00+00:00",
+   "excerpt": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant…"
+  },
+  {
+   "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
+   "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T13:39:41+00:00",
+   "excerpt": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans…"
+  },
+  {
+   "title": "Tailscale - Limitez votre agent IA à une seule machine",
+   "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-29T13:25:21+00:00",
+   "excerpt": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées…"
+  },
+  {
+   "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T13:24:53+00:00",
+   "excerpt": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans…"
+  },
   {
    "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
@@ -21,6 +63,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-29T11:32:24+00:00",
    "excerpt": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs…"
+  },
+  {
+   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
+   "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+   "source": "LeMagIT",
+   "date": "2026-12-29T10:04:00+00:00",
+   "excerpt": "De la ligne relue au relais entre agents, développer avec l’IA peut signifier des choses très différentes. C’est ce que rappelle David Gued (Converteo), dans cette…"
   },
   {
    "title": "Avec Codex Cloud, OpenAI permet de prototyper des applications iOS sans Xcode",
@@ -126,55 +175,6 @@
    "source": "IT-Connect",
    "date": "2026-12-27T18:39:00+00:00",
    "excerpt": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les…"
-  },
-  {
-   "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
-   "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-26T08:40:03+00:00",
-   "excerpt": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots."
-  },
-  {
-   "title": "La justice néerlandaise ordonne à Meta de suspendre la vente de ses lunettes connectées",
-   "link": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T16:00:00+00:00",
-   "excerpt": "Le tribunal d'Amsterdam estime que les lunettes connectées de Meta ne protègent pas suffisamment les personnes susceptibles d'être filmées à leur insu. Il interdit…"
-  },
-  {
-   "title": "L’IA s’invite dans l’ERP : comment Business Central réconcilie enfin logistique et finance ?",
-   "link": "https://siecledigital.fr/2026/12/24/lia-sinvite-dans-lerp-comment-business-central-reconcilie-enfin-logistique-et-finance/",
-   "source": "Siècle Digital",
-   "date": "2026-12-24T15:23:08+00:00",
-   "excerpt": "Les systèmes d’information des entreprises doivent répondre à des enjeux croissants de fiabilité des données, de fluidité des opérations et de pilotage financier…"
-  },
-  {
-   "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
-   "link": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-24T14:17:25+00:00",
-   "excerpt": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de…"
-  },
-  {
-   "title": "Face aux cyberattaques IA, Cloudflare enregistre une hausse de 3 000 % des demandes d’assistance en décembre",
-   "link": "https://siecledigital.fr/2026/12/24/face-aux-cyberattaques-ia-cloudflare-enregistre-une-hausse-de-3-000-des-demandes-dassistance-en-decembre/",
-   "source": "Siècle Digital",
-   "date": "2026-12-24T13:34:55+00:00",
-   "excerpt": "Dans sa dernière publication, Cloudflare dévoile une hausse spectaculaire de 3 000 % des demandes d’intervention liées à des incidents de sécurité depuis le début de…"
-  },
-  {
-   "title": "Meta aurait participé à la plus grande opération de piratage de livres de l’histoire des États-Unis",
-   "link": "https://siecledigital.fr/2026/12/24/meta-aurait-participe-a-la-plus-grande-operation-de-piratage-de-livres-de-lhistoire-des-etats-unis/",
-   "source": "Siècle Digital",
-   "date": "2026-12-24T13:32:54+00:00",
-   "excerpt": "Meta n’aurait pas seulement téléchargé des millions de livres pour entraîner ses modèles d’IA, mais aurait aussi participé à ce que les plaignants présentent comme la…"
-  },
-  {
-   "title": "ChatGPT sait désormais générer des bruitages, des musiques et des voix à partir d’un simple texte",
-   "link": "https://siecledigital.fr/2026/12/24/chatgpt-sait-desormais-generer-des-bruitages-des-musiques-et-des-voix-a-partir-dun-simple-texte/",
-   "source": "Siècle Digital",
-   "date": "2026-12-24T13:30:28+00:00",
-   "excerpt": "OpenAI vient de dévoiler une nouvelle fonctionnalité pour ChatGPT. Il peut désormais générer des bruitages, des musiques instrumentales et même des voix synthétiques à…"
   }
  ]
 }
