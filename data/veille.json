@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:11:47+00:00",
+ "updated": "2026-12-29T19:23:38+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Google confirme le vol de code de deux modèles Gemini 4",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-29T16:07:58+00:00",
+   "excerpt": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification…"
+  },
   {
    "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
@@ -149,11 +156,11 @@
    "excerpt": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur."
   },
   {
-   "title": "2026, l'année des véritables débuts de l'inférence locale",
+   "title": "2026, l’année des véritables débuts de l’inférence locale",
    "link": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
    "source": "LeMagIT",
    "date": "2026-12-28T12:17:00+00:00",
-   "excerpt": "L'IA générative pour tous, sur le terminal, sans Cloud ? Depuis le printemps, ce n'est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne…"
+   "excerpt": "L’IA générative pour tous, sur le terminal, sans cloud ? Depuis le printemps, ce n’est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne…"
   },
   {
    "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
@@ -168,13 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-28T08:55:00+00:00",
    "excerpt": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data…"
-  },
-  {
-   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
-   "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
-   "source": "IT-Connect",
-   "date": "2026-12-27T18:39:00+00:00",
-   "excerpt": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait. Le post Les…"
   }
  ]
 }
