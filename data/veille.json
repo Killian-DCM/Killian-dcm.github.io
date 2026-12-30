@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:10:59+00:00",
+ "updated": "2026-12-30T13:26:55+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,34 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-30T13:00:00+00:00",
+   "excerpt": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs…"
+  },
+  {
+   "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-30T11:53:13+00:00",
+   "excerpt": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des…"
+  },
+  {
+   "title": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
+   "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/aws-prive-les-entreprises-de-remises-sur-les-reservations-de-gpu-rubin",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-30T10:42:20+00:00",
+   "excerpt": "AWS exclut les nouvelles offres EC2 Capacity Blocks et SageMaker Flexible Training Plans de ses remises tarifaires générales négociées avec les entreprises. La mesure…"
+  },
+  {
+   "title": "Qui finance le deuxième déploiement d’un logiciel ?",
+   "link": "https://www.lemondeinformatique.fr/it-direction/qui-finance-le-deuxieme-deploiement-d-un-logiciel",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-30T10:16:19+00:00",
+   "excerpt": "Un pilote d’intelligence artificielle peut satisfaire son premier client et laisser son éditeur à court de trésorerie. Entre la démonstration et la vente à un deuxième…"
+  },
   {
    "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
    "link": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
@@ -147,34 +175,6 @@
    "source": "Korben",
    "date": "2026-12-29T07:38:27+00:00",
    "excerpt": "Dernière mise à jour : 29 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. Salut tout le monde, Alors faut pas oublier que le vrai…"
-  },
-  {
-   "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
-   "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-29T07:26:22+00:00",
-   "excerpt": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos…"
-  },
-  {
-   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
-   "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
-   "source": "IT-Connect",
-   "date": "2026-12-28T22:54:00+00:00",
-   "excerpt": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude…"
-  },
-  {
-   "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
-   "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
-   "source": "IT-Connect",
-   "date": "2026-12-28T21:35:52+00:00",
-   "excerpt": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post…"
-  },
-  {
-   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-28T14:32:02+00:00",
-   "excerpt": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci…"
   }
  ]
 }
