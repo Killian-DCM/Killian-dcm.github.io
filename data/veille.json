@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:38:28+00:00",
+ "updated": "2026-12-30T10:10:59+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
+   "link": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-30T10:03:49+00:00",
+   "excerpt": "La suspension temporaire de deux modèles d'Anthropic en juin a ravivé les préoccupations de plusieurs entreprises européennes quant à la continuité de leurs services…"
+  },
+  {
+   "title": "Freenet 1.0 - Un web sans serveurs mais plus anonyme",
+   "link": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-30T08:08:09+00:00",
+   "excerpt": "J'ai fait tourner un nœud Freenet 1.0.2 : les sites s'ouvrent sans hébergeur, mais les machines voisines voient votre IP. L'ancien réseau s'appelle Hyphanet."
+  },
   {
    "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
    "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
@@ -161,20 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-28T14:32:02+00:00",
    "excerpt": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci…"
-  },
-  {
-   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-28T14:12:00+00:00",
-   "excerpt": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de…"
-  },
-  {
-   "title": "Mario saute et c'est l'IA qui pilote",
-   "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-28T13:04:39+00:00",
-   "excerpt": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur."
   }
  ]
 }
