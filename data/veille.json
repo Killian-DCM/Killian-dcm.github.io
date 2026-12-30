@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:12:36+00:00",
+ "updated": "2026-12-30T19:21:22+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -23,6 +23,13 @@
    "excerpt": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion…"
   },
   {
+   "title": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale",
+   "link": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale",
+   "source": "LeMagIT",
+   "date": "2026-12-30T13:20:00+00:00",
+   "excerpt": "Si Gartner reconnaît les capacités d’IA agentique de Boomi, l’éditeur ne permet pas à ses clients de maintenir le control plane de sa solution. Il compte toutefois…"
+  },
+  {
    "title": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
    "source": "Le Monde Informatique",
@@ -35,6 +42,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-30T11:53:13+00:00",
    "excerpt": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des…"
+  },
+  {
+   "title": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA",
+   "link": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA",
+   "source": "LeMagIT",
+   "date": "2026-12-30T11:11:00+00:00",
+   "excerpt": "Ce nouveau numéro de Storage s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage dans un contexte où la pénurie de mémoires NAND les empêche de…"
   },
   {
    "title": "AWS prive les entreprises de remises sur les réservations de GPU Rubin",
@@ -161,20 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-29T12:10:15+00:00",
    "excerpt": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un…"
-  },
-  {
-   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T11:32:24+00:00",
-   "excerpt": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs…"
-  },
-  {
-   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
-   "link": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
-   "source": "LeMagIT",
-   "date": "2026-12-29T10:04:00+00:00",
-   "excerpt": "De la ligne relue au relais entre agents, développer avec l’IA peut signifier des choses très différentes. C’est ce que rappelle David Gued (Converteo), dans cette…"
   }
  ]
 }
