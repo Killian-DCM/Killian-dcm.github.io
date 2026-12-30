@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:59:49+00:00",
+ "updated": "2026-12-30T01:31:53+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+   "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+   "source": "IT-Connect",
+   "date": "2026-12-29T23:32:53+00:00",
+   "excerpt": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post…"
+  },
   {
    "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
    "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
@@ -168,13 +175,6 @@
    "source": "LeMagIT",
    "date": "2026-12-28T12:17:00+00:00",
    "excerpt": "L’IA générative pour tous, sur le terminal, sans cloud ? Depuis le printemps, ce n’est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne…"
-  },
-  {
-   "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-28T10:33:47+00:00",
-   "excerpt": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus…"
   }
  ]
 }
