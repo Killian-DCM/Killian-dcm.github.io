@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:21:22+00:00",
+ "updated": "2026-12-31T04:19:56+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+   "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+   "source": "IT-Connect",
+   "date": "2026-12-31T02:24:41+00:00",
+   "excerpt": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la…"
+  },
   {
    "title": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
    "link": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-29T13:24:53+00:00",
    "excerpt": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans…"
-  },
-  {
-   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T12:10:15+00:00",
-   "excerpt": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un…"
   }
  ]
 }
