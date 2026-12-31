@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:19:56+00:00",
+ "updated": "2026-12-31T10:11:22+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,34 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-31T09:55:55+00:00",
+   "excerpt": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des…"
+  },
+  {
+   "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
+   "link": "https://www.lemondeinformatique.fr/it-direction/ia-en-2027-le-patron-de-microsoft-ai-predit-une-automatisation-massive-et-redoute-une-perte-de-controle",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-31T09:13:45+00:00",
+   "excerpt": "Deux jours après l'appel de Satya Nadella à mieux contrôler les agents IA, le patron de Microsoft AI livre quinze prédictions pour 2027. Mustafa Suleyman maintient que…"
+  },
+  {
+   "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+   "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+   "source": "Korben",
+   "date": "2026-12-31T08:00:00+00:00",
+   "excerpt": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier."
+  },
+  {
+   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-31T07:45:00+00:00",
+   "excerpt": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de…"
+  },
   {
    "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
    "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
@@ -147,34 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-29T15:15:50+00:00",
    "excerpt": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre…"
-  },
-  {
-   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T14:00:00+00:00",
-   "excerpt": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant…"
-  },
-  {
-   "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
-   "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-29T13:39:41+00:00",
-   "excerpt": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans…"
-  },
-  {
-   "title": "Tailscale - Limitez votre agent IA à une seule machine",
-   "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-   "source": "Korben",
-   "date": "2026-12-29T13:25:21+00:00",
-   "excerpt": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées…"
-  },
-  {
-   "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T13:24:53+00:00",
-   "excerpt": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans…"
   }
  ]
 }
