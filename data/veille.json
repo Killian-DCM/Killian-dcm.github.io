@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:11:22+00:00",
+ "updated": "2026-12-31T13:26:19+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,20 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-31T12:45:00+00:00",
+   "excerpt": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie…"
+  },
+  {
+   "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
+   "link": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+   "source": "Le Monde Informatique",
+   "date": "2026-12-31T10:22:49+00:00",
+   "excerpt": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times…"
+  },
   {
    "title": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
    "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
@@ -35,6 +49,13 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-31T07:45:00+00:00",
    "excerpt": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de…"
+  },
+  {
+   "title": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course",
+   "link": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course",
+   "source": "LeMagIT",
+   "date": "2026-12-31T06:49:00+00:00",
+   "excerpt": "La nouvelle norme FC-RDMA doit permettre de réutiliser les baies de stockage de type FC dans les projets d’IA qui, sinon, auraient nécessité l’achat de nouvelles baies…"
   },
   {
    "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
@@ -154,27 +175,6 @@
    "source": "IT-Connect",
    "date": "2026-12-29T20:06:00+00:00",
    "excerpt": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code…"
-  },
-  {
-   "title": "Google confirme le vol de code de deux modèles Gemini 4",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T16:07:58+00:00",
-   "excerpt": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification…"
-  },
-  {
-   "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T15:28:04+00:00",
-   "excerpt": "Après avoir désactivé un module d'inspection des postes de travail intégré à Claude Desktop, Anthropic reconnaît avoir mené une expérimentation similaire sur ses…"
-  },
-  {
-   "title": "Reflection AI fait tourner Beam 1.0 sur quatre GPU Nvidia B300",
-   "link": "https://www.lemondeinformatique.fr/donnees-ia/reflection-ai-fait-tourner-beam-1-0-sur-quatre-gpu-nvidia-b300",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-29T15:15:50+00:00",
-   "excerpt": "Grâce à la quantification en FP8 et NVFP4, le modèle de 501 milliards de paramètres de Reflection AI conserve sa fenêtre de contexte d'un million de tokens sur quatre…"
   }
  ]
 }
