@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:38:29+00:00",
+ "updated": "2027-01-01T16:07:36+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+   "link": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+   "source": "IT-Connect",
+   "date": "2027-01-01T14:46:15+00:00",
+   "excerpt": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés. Le post Nuclei piégé…"
+  },
   {
    "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
    "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-30T10:16:19+00:00",
    "excerpt": "Un pilote d’intelligence artificielle peut satisfaire son premier client et laisser son éditeur à court de trésorerie. Entre la démonstration et la vente à un deuxième…"
-  },
-  {
-   "title": "Des entreprises européennes misent sur Mistral pour réduire leur dépendance à l'IA américaine",
-   "link": "https://www.lemondeinformatique.fr/it-direction/des-entreprises-europeennes-misent-sur-mistral-pour-reduire-leur-dependance-a-l-ia-americaine",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-30T10:03:49+00:00",
-   "excerpt": "La suspension temporaire de deux modèles d'Anthropic en juin a ravivé les préoccupations de plusieurs entreprises européennes quant à la continuité de leurs services…"
   }
  ]
 }
