@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:59:50+00:00",
+ "updated": "2027-01-02T15:55:00+00:00",
  "sources": [
   "IT-Connect",
   "Le Monde Informatique",
@@ -8,6 +8,13 @@
   "Siècle Digital"
  ],
  "items": [
+  {
+   "title": "PlayStation : Sony peut entraîner son IA avec vos données, et aucun réglage ne permet de refuser",
+   "link": "https://www.it-connect.fr/playstation-donnees-joueurs-entrainement-ia/",
+   "source": "IT-Connect",
+   "date": "2027-01-02T14:39:08+00:00",
+   "excerpt": "PlayStation : Sony s'autorise à entraîner son IA avec vos données personnelles, sans réglage pour refuser. Voici comment vous y opposer grâce au RGPD. Le post…"
+  },
   {
    "title": "Ma sélection 100% meufs pour votre veille tech 2027",
    "link": "https://korben.info/meufs-tech-a-suivre-2027.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
@@ -168,13 +175,6 @@
    "source": "Le Monde Informatique",
    "date": "2026-12-30T11:53:13+00:00",
    "excerpt": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des…"
-  },
-  {
-   "title": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA",
-   "link": "https://www.lemagit.fr/actualites/366656179/Storage-43-Face-a-la-penurie-de-NAND-le-secteur-du-stockage-se-reoriente-vers-les-outils-dIA",
-   "source": "LeMagIT",
-   "date": "2026-12-30T11:11:00+00:00",
-   "excerpt": "Ce nouveau numéro de Storage s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage dans un contexte où la pénurie de mémoires NAND les empêche de…"
   }
  ]
 }
